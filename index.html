@@ -12,10 +12,10 @@
 <style>
 /* ================= 1. VARIABLES ================= */
 :root{
-  --verde:#16C25A; --verde-2:#0FA64B; --verde-deep:#0B6B33; --verde-ink:#064A24; --verde-soft:#DFF8E9;
-  --rojo:#E3263D; --rojo-deep:#B5172C; --rojo-soft:#FFE3E7;
-  --amarillo:#FFC83D; --amarillo-soft:#FFF1C4;
-  --crema:#FFF9EF; --ink:#1F1A17; --muted:#6F655C; --line:#EFE4D3;
+  --verde:#E0457B; --verde-2:#C92A62; --verde-deep:#8E1B44; --verde-ink:#3E1424; --verde-soft:#FDE7EF;
+  --rojo:#5A3426; --rojo-deep:#3B2119; --rojo-soft:#F5E6DF;
+  --amarillo:#F2B84B; --amarillo-soft:#FFF0D6;
+  --crema:#FFF7F3; --ink:#2B1D18; --muted:#7A6560; --line:#F2DED6;
 }
 *{ box-sizing:border-box; margin:0; padding:0; }
 html{ scroll-behavior:smooth; }
@@ -27,7 +27,7 @@ img{ max-width:100%; height:auto; display:block; }
 .narrow{ max-width:780px; margin-left:auto; margin-right:auto; }
 .center{ text-align:center; }
 section{ padding:72px 0; }
-.eyebrow{ display:inline-block; letter-spacing:.14em; text-transform:uppercase; font-size:12px; font-weight:800; color:#7A4E00; background:var(--amarillo-soft); padding:6px 14px; border-radius:30px; }
+.eyebrow{ display:inline-block; letter-spacing:.14em; text-transform:uppercase; font-size:12px; font-weight:800; color:#8E1B44; background:#FDE7EF; padding:6px 14px; border-radius:30px; }
 h2.title{ font-family:Georgia,serif; font-size:clamp(28px,4.2vw,44px); line-height:1.12; margin:14px 0 12px; }
 .r{ color:var(--rojo); } .g{ color:var(--verde-2); }
 .mark{ background:linear-gradient(transparent 58%, var(--amarillo) 58%); padding:0 3px; }
@@ -35,15 +35,15 @@ h2.title{ font-family:Georgia,serif; font-size:clamp(28px,4.2vw,44px); line-heig
 .tiny{ font-size:12px; color:var(--muted); }
 
 /* ================= 3. BOTONES ================= */
-.cta{ display:inline-flex; align-items:center; justify-content:center; gap:10px; background:linear-gradient(180deg,#1FBF5B,#0A8A3D); color:#fff; font-weight:900; font-size:19px; letter-spacing:.02em; padding:20px 42px; border-radius:60px; text-decoration:none; text-transform:uppercase; border:0; cursor:pointer; text-align:center;
-  box-shadow:0 12px 28px rgba(15,166,75,.45), inset 0 -4px 0 rgba(0,0,0,.12); animation:pulse 1.8s infinite; transition:transform .15s; }
+.cta{ display:inline-flex; align-items:center; justify-content:center; gap:10px; background:linear-gradient(180deg,#EC5A8B,#C2255C); color:#fff; font-weight:900; font-size:19px; letter-spacing:.02em; padding:20px 42px; border-radius:60px; text-decoration:none; text-transform:uppercase; border:0; cursor:pointer; text-align:center;
+  box-shadow:0 12px 28px rgba(201,42,98,.45), inset 0 -4px 0 rgba(0,0,0,.12); animation:pulse 1.8s infinite; transition:transform .15s; }
 .cta:hover{ transform:translateY(-2px) scale(1.02); }
 .cta.big{ font-size:21px; padding:22px 46px; }
 .cta.block{ width:100%; }
 .cta.alt{ background:#fff; color:var(--verde-deep); animation:none; box-shadow:0 8px 20px rgba(0,0,0,.12); }
-.cta.gold{ background:linear-gradient(180deg,#FFD45C,var(--amarillo)); color:#4a3300; animation:pulseY 1.8s infinite; }
-@keyframes pulse{ 0%{box-shadow:0 12px 28px rgba(15,166,75,.45),0 0 0 0 rgba(22,194,90,.65);} 70%{box-shadow:0 12px 28px rgba(15,166,75,.45),0 0 0 22px rgba(22,194,90,0);} 100%{box-shadow:0 12px 28px rgba(15,166,75,.45),0 0 0 0 rgba(22,194,90,0);} }
-@keyframes pulseY{ 0%{box-shadow:0 12px 28px rgba(0,0,0,.25),0 0 0 0 rgba(255,200,61,.7);} 70%{box-shadow:0 12px 28px rgba(0,0,0,.25),0 0 0 22px rgba(255,200,61,0);} 100%{box-shadow:0 12px 28px rgba(0,0,0,.25),0 0 0 0 rgba(255,200,61,0);} }
+.cta.gold{ background:linear-gradient(180deg,#F7CB72,var(--amarillo)); color:#4a3300; animation:pulseY 1.8s infinite; }
+@keyframes pulse{ 0%{box-shadow:0 12px 28px rgba(201,42,98,.45),0 0 0 0 rgba(236,90,139,.65);} 70%{box-shadow:0 12px 28px rgba(201,42,98,.45),0 0 0 22px rgba(236,90,139,0);} 100%{box-shadow:0 12px 28px rgba(201,42,98,.45),0 0 0 0 rgba(236,90,139,0);} }
+@keyframes pulseY{ 0%{box-shadow:0 12px 28px rgba(0,0,0,.25),0 0 0 0 rgba(242,184,75,.7);} 70%{box-shadow:0 12px 28px rgba(0,0,0,.25),0 0 0 22px rgba(242,184,75,0);} 100%{box-shadow:0 12px 28px rgba(0,0,0,.25),0 0 0 0 rgba(242,184,75,0);} }
 .under-cta{ font-size:13.5px; color:var(--muted); margin-top:12px; font-weight:600; }
 
 /* ================= 4. BARRA SUPERIOR ================= */
@@ -53,15 +53,15 @@ h2.title{ font-family:Georgia,serif; font-size:clamp(28px,4.2vw,44px); line-heig
 @keyframes blink{ 50%{opacity:.2;} }
 
 /* ================= 5. HERO ================= */
-.hero{ padding:52px 0 64px; background:radial-gradient(60% 60% at 90% 10%, rgba(22,194,90,.18), transparent 60%), radial-gradient(50% 50% at 0% 100%, rgba(255,200,61,.25), transparent 60%), var(--crema); }
+.hero{ padding:52px 0 64px; background:radial-gradient(60% 60% at 90% 10%, rgba(236,90,139,.18), transparent 60%), radial-gradient(50% 50% at 0% 100%, rgba(242,184,75,.25), transparent 60%), var(--crema); }
 .hero-grid{ display:grid; grid-template-columns:1.05fr .95fr; gap:46px; align-items:center; }
 .hero h1{ font-family:Georgia,serif; font-size:clamp(31px,4.5vw,50px); line-height:1.08; margin:16px 0 16px; }
 .checks{ list-style:none; margin:20px 0 26px; }
 .checks li{ position:relative; padding-left:34px; margin-bottom:10px; font-size:16.5px; font-weight:600; }
 .checks li:before{ content:"✓"; position:absolute; left:0; top:1px; width:24px; height:24px; border-radius:50%; background:var(--verde); color:#fff; font-weight:900; font-size:13px; display:flex; align-items:center; justify-content:center; }
 .hero-img{ position:relative; }
-.hero-img img{ border-radius:24px; box-shadow:0 30px 60px rgba(11,107,51,.28); transform:rotate(1.5deg); border:6px solid #fff; }
-.sticker{ position:absolute; top:-20px; right:-12px; width:126px; height:126px; border-radius:50%; background:var(--rojo); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; font-weight:900; line-height:1.05; box-shadow:0 10px 24px rgba(227,38,61,.45); border:4px dashed #ffd1d7; animation:wobble 3s ease-in-out infinite; font-size:12px; letter-spacing:.04em; }
+.hero-img img{ border-radius:24px; box-shadow:0 30px 60px rgba(142,27,68,.28); transform:rotate(1.5deg); border:6px solid #fff; }
+.sticker{ position:absolute; top:-20px; right:-12px; width:126px; height:126px; border-radius:50%; background:var(--rojo); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; font-weight:900; line-height:1.05; box-shadow:0 10px 24px rgba(74,44,33,.45); border:4px dashed #F2D3C4; animation:wobble 3s ease-in-out infinite; font-size:12px; letter-spacing:.04em; }
 .sticker .big{ font-size:34px; letter-spacing:0; margin:2px 0; }
 @keyframes wobble{ 0%,100%{transform:rotate(12deg) scale(1);} 50%{transform:rotate(6deg) scale(1.06);} }
 .floatbadge{ position:absolute; bottom:24px; left:-18px; background:#fff; border-radius:16px; padding:12px 16px; box-shadow:0 14px 30px rgba(0,0,0,.15); display:flex; align-items:center; gap:10px; font-weight:800; font-size:14px; line-height:1.25; animation:float 4s ease-in-out infinite; }
@@ -76,7 +76,7 @@ h2.title{ font-family:Georgia,serif; font-size:clamp(28px,4.2vw,44px); line-heig
 
 /* ================= 7. URGENCIA / PROBLEMA ================= */
 .problem{ background:#fff; }
-.reyesbox{ display:inline-flex; align-items:center; gap:18px; margin:30px auto 0; background:linear-gradient(120deg,var(--rojo),#FF5A6E); color:#fff; border-radius:22px; padding:18px 30px; box-shadow:0 16px 34px rgba(227,38,61,.3); }
+.reyesbox{ display:inline-flex; align-items:center; gap:18px; margin:30px auto 0; background:linear-gradient(120deg,var(--rojo),#8A5240); color:#fff; border-radius:22px; padding:18px 30px; box-shadow:0 16px 34px rgba(74,44,33,.3); }
 .reyesbox .n{ font-family:Georgia,serif; font-size:56px; font-weight:900; line-height:1; }
 .reyesbox .t{ text-align:left; font-weight:800; font-size:17px; line-height:1.3; }
 .grid3{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:34px; }
@@ -109,7 +109,7 @@ h2.title{ font-family:Georgia,serif; font-size:clamp(28px,4.2vw,44px); line-heig
 .how-grid{ display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:center; }
 .how-grid img{ border-radius:24px; box-shadow:0 24px 50px rgba(0,0,0,.15); }
 .step{ display:flex; gap:16px; margin-bottom:22px; }
-.step .n{ flex:0 0 auto; width:48px; height:48px; border-radius:50%; background:var(--verde); color:#fff; font-weight:900; font-size:20px; display:flex; align-items:center; justify-content:center; box-shadow:0 8px 18px rgba(15,166,75,.35); }
+.step .n{ flex:0 0 auto; width:48px; height:48px; border-radius:50%; background:var(--verde); color:#fff; font-weight:900; font-size:20px; display:flex; align-items:center; justify-content:center; box-shadow:0 8px 18px rgba(201,42,98,.35); }
 .step b{ font-size:18px; display:block; } .step p{ color:#5c5249; font-size:15px; }
 
 /* ================= 11. GANANCIA ================= */
@@ -123,7 +123,7 @@ h2.title{ font-family:Georgia,serif; font-size:clamp(28px,4.2vw,44px); line-heig
 .mcard .gain{ margin-top:14px; background:var(--verde-soft); color:var(--verde-deep); border-radius:14px; padding:12px; font-weight:900; font-size:26px; }
 .mcard .gain small{ display:block; font-size:12px; font-weight:700; letter-spacing:.06em; }
 .payback{ position:relative; z-index:1; margin:26px auto 0; max-width:720px; background:var(--amarillo); color:#3f2c00; border-radius:18px; padding:16px 22px; font-weight:800; font-size:18px; box-shadow:0 12px 26px rgba(0,0,0,.2); }
-.pnote{ text-align:center; color:#dff7e8; font-size:13px; margin-top:14px; position:relative; z-index:1; max-width:760px; margin-left:auto; margin-right:auto; }
+.pnote{ text-align:center; color:#FFD9E6; font-size:13px; margin-top:14px; position:relative; z-index:1; max-width:760px; margin-left:auto; margin-right:auto; }
 .money.two{ grid-template-columns:repeat(2,1fr); max-width:720px; margin-left:auto; margin-right:auto; }
 
 /* ===== POR DENTRO ===== */
@@ -138,13 +138,13 @@ h2.title{ font-family:Georgia,serif; font-size:clamp(28px,4.2vw,44px); line-heig
 
 /* ================= 12. SIN AZÚCAR ================= */
 .diff{ background:#fff; }
-.diffbox{ display:grid; grid-template-columns:300px 1fr; gap:34px; align-items:center; background:linear-gradient(120deg,#FFF6D6,#FFFBEB); border:3px solid var(--amarillo); border-radius:28px; padding:26px; position:relative; }
+.diffbox{ display:grid; grid-template-columns:300px 1fr; gap:34px; align-items:center; background:linear-gradient(120deg,#FFF3E0,#FFFAF2); border:3px solid var(--amarillo); border-radius:28px; padding:26px; position:relative; }
 .diffbox img{ border-radius:20px; }
 .diffbox h3{ font-family:Georgia,serif; font-size:30px; margin:10px 0 8px; line-height:1.15; }
 .newtag{ position:absolute; top:-15px; right:26px; background:var(--rojo); color:#fff; font-weight:900; padding:7px 16px; border-radius:30px; font-size:13px; transform:rotate(3deg); }
 
 /* ================= 13. STACK DE VALOR ================= */
-.stack{ background:linear-gradient(180deg,#FFF1C4,var(--crema)); }
+.stack{ background:linear-gradient(180deg,#FFF0D6,var(--crema)); }
 .stack-grid{ display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:center; margin-top:34px; }
 .stack-grid img{ border-radius:24px; box-shadow:0 24px 50px rgba(0,0,0,.18); }
 .vtable{ background:#fff; border-radius:22px; padding:10px 22px; box-shadow:0 14px 34px rgba(0,0,0,.08); text-align:left; }
@@ -161,8 +161,8 @@ h2.title{ font-family:Georgia,serif; font-size:clamp(28px,4.2vw,44px); line-heig
 .planes{ background:#fff; }
 .pgrid{ display:grid; grid-template-columns:1fr 1.12fr; gap:26px; max-width:900px; margin:36px auto 0; align-items:center; text-align:left; }
 .plan{ border:2px solid var(--line); border-radius:26px; padding:32px 28px; background:#fff; }
-.plan.best{ border:3px solid var(--verde); box-shadow:0 26px 60px rgba(15,166,75,.22); position:relative; background:linear-gradient(180deg,#F2FFF7,#fff 35%); }
-.plan .ribbon{ position:absolute; top:-17px; left:50%; transform:translateX(-50%); background:linear-gradient(90deg,var(--rojo),#FF5A6E); color:#fff; font-size:13px; font-weight:900; letter-spacing:.06em; padding:8px 22px; border-radius:40px; text-transform:uppercase; white-space:nowrap; box-shadow:0 8px 18px rgba(227,38,61,.35); }
+.plan.best{ border:3px solid var(--verde); box-shadow:0 26px 60px rgba(201,42,98,.22); position:relative; background:linear-gradient(180deg,#FFF1F6,#fff 35%); }
+.plan .ribbon{ position:absolute; top:-17px; left:50%; transform:translateX(-50%); background:linear-gradient(90deg,var(--rojo),#8A5240); color:#fff; font-size:13px; font-weight:900; letter-spacing:.06em; padding:8px 22px; border-radius:40px; text-transform:uppercase; white-space:nowrap; box-shadow:0 8px 18px rgba(74,44,33,.35); }
 .plan .pname{ font-family:Georgia,serif; font-size:24px; }
 .plan .price{ margin:10px 0 2px; display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
 .plan .old{ color:#aa9f94; text-decoration:line-through; font-size:17px; font-weight:700; }
@@ -192,8 +192,8 @@ h2.title{ font-family:Georgia,serif; font-size:clamp(28px,4.2vw,44px); line-heig
 
 /* ================= 16. GARANTÍA ================= */
 .guar{ background:#fff; }
-.guarbox{ display:grid; grid-template-columns:auto 1fr; gap:30px; align-items:center; border-radius:26px; padding:34px; background:linear-gradient(120deg,#E8FAEF,#F7FFFA); border:3px solid var(--verde); }
-.seal{ width:130px; height:130px; border-radius:50%; background:radial-gradient(circle at 30% 30%,#2BE07A,var(--verde-2)); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; font-weight:900; line-height:1.05; box-shadow:0 14px 30px rgba(15,166,75,.4); border:5px solid #fff; outline:3px solid var(--verde); }
+.guarbox{ display:grid; grid-template-columns:auto 1fr; gap:30px; align-items:center; border-radius:26px; padding:34px; background:linear-gradient(120deg,#FDEEF3,#FFF9FB); border:3px solid var(--verde); }
+.seal{ width:130px; height:130px; border-radius:50%; background:radial-gradient(circle at 30% 30%,#F06A97,var(--verde-2)); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; font-weight:900; line-height:1.05; box-shadow:0 14px 30px rgba(201,42,98,.4); border:5px solid #fff; outline:3px solid var(--verde); }
 .seal .n{ font-size:44px; } .seal small{ font-size:11px; letter-spacing:.08em; }
 .guarbox h3{ font-family:Georgia,serif; font-size:28px; margin:10px 0 8px; }
 
@@ -207,11 +207,11 @@ h2.title{ font-family:Georgia,serif; font-size:clamp(28px,4.2vw,44px); line-heig
 .q.open .a{ max-height:300px; } .q.open .pm{ background:var(--verde); color:#fff; }
 
 /* ================= 18. FINAL ================= */
-.final{ background:radial-gradient(70% 90% at 50% 0%, #25D96C 0%, var(--verde-2) 45%, var(--verde-deep) 100%); color:#fff; text-align:center; }
+.final{ background:radial-gradient(70% 90% at 50% 0%, #EC5A8B 0%, var(--verde-2) 45%, var(--verde-deep) 100%); color:#fff; text-align:center; }
 .final h2{ font-family:Georgia,serif; font-size:clamp(30px,4.4vw,46px); line-height:1.12; margin:12px 0; }
-.final p{ color:#e6fbef; max-width:620px; margin:0 auto 28px; font-size:18px; }
-.ps{ max-width:640px; margin:34px auto 0; background:rgba(255,255,255,.1); border:1px dashed rgba(255,255,255,.45); border-radius:16px; padding:18px 22px; text-align:left; font-size:15.5px; color:#f0fff5; }
-footer{ background:var(--verde-ink); color:#bfe8cf; text-align:center; padding:28px 16px 96px; font-size:12.5px; }
+.final p{ color:#FFE3EC; max-width:620px; margin:0 auto 28px; font-size:18px; }
+.ps{ max-width:640px; margin:34px auto 0; background:rgba(255,255,255,.1); border:1px dashed rgba(255,255,255,.45); border-radius:16px; padding:18px 22px; text-align:left; font-size:15.5px; color:#FFF0F5; }
+footer{ background:var(--verde-ink); color:#F3C9D7; text-align:center; padding:28px 16px 96px; font-size:12.5px; }
 
 /* ================= 19. CTA FIJO MÓVIL ================= */
 .sticky{ display:none; position:fixed; left:12px; right:12px; bottom:12px; z-index:70; transform:translateY(160%); transition:transform .3s ease; }
@@ -347,11 +347,12 @@ footer{ background:var(--verde-ink); color:#bfe8cf; text-align:center; padding:2
       <figure><img src="/img/postres/pag-etiquetas.jpg" width="600" height="849" loading="lazy" alt="Etiquetas para vasos listas para imprimir"><figcaption>48 etiquetas para imprimir</figcaption></figure>
     </div>
     <div class="vtable" style="max-width:720px;margin:34px auto 0">
-      <div class="vrow"><span>📘 Recetario <b>Postres en Vaso para Vender</b> · 40 recetas</span><span class="v">✓</span></div>
-      <div class="vrow bono"><span><span class="tag">BONO</span>📊 Calculadora de costos en Excel (con tus precios)</span><span class="v">✓</span></div>
-      <div class="vrow bono"><span><span class="tag">BONO</span>🏷️ 48 etiquetas para tus vasos</span><span class="v">✓</span></div>
-      <div class="vrow"><span>💬 Guía para vender: menú, precios y mensajes de WhatsApp</span><span class="v">✓</span></div>
-      <div class="vtoday"><span>Todo hoy por</span><span class="p">$97 MXN</span></div>
+      <div class="vrow"><span>📘 Recetario <b>Postres en Vaso para Vender</b> · 40 recetas con costo y precio</span><span class="v">$197</span></div>
+      <div class="vrow bono"><span><span class="tag">BONO</span>📊 Calculadora de costos en Excel</span><span class="v">$97</span></div>
+      <div class="vrow bono"><span><span class="tag">BONO</span>🏷️ 48 etiquetas para tus vasos</span><span class="v">$67</span></div>
+      <div class="vrow bono"><span><span class="tag">BONO</span>💬 Guía para vender: menú, precios y mensajes de WhatsApp</span><span class="v">$97</span></div>
+      <div class="vtotal"><span>Valor de referencia</span><span class="ref" style="text-decoration:line-through">$458 MXN</span></div>
+      <div class="vtoday"><span>Hoy, todo por</span><span class="p">$97 MXN</span></div>
     </div>
   </div>
 </section>
@@ -365,8 +366,9 @@ footer{ background:var(--verde-ink); color:#bfe8cf; text-align:center; padding:2
       <div class="ribbon">⭐ Precio de lanzamiento</div>
       <img class="mini" src="/img/postres/cover.jpg" width="900" height="1125" loading="lazy" alt="">
       <div class="pname">🥤 Postres en Vaso para Vender</div>
-      <div class="price"><span class="now">$97</span><span class="cur">MXN</span></div>
+      <div class="price"><span class="old">$458</span><span class="now">$97</span><span class="cur">MXN</span></div>
       <div class="once">IVA incluido · pago único · acceso de por vida</div>
+      <span class="raise">Ahorras $361 · menos de $2.50 por receta</span>
       <ul>
         <li><b>40 recetas</b> con gramos exactos, paso a paso</li>
         <li><b>Costo y precio sugerido</b> de cada postre</li>
@@ -376,7 +378,7 @@ footer{ background:var(--verde-ink); color:#bfe8cf; text-align:center; padding:2
       </ul>
       <a href="#" data-buy="main" class="cta block">¡Quiero mi recetario! →</a>
     </div>
-    <div class="paynote" style="max-width:640px;margin:18px auto 0;background:#fff8e1;border:2px dashed #f2b705;border-radius:14px;padding:14px 16px;font-size:15.5px;font-weight:600;line-height:1.45">💳 <b>Paga con tarjeta o Mercado Pago y empieza hoy:</b> el acceso te llega al correo en minutos.<br>🏪 ¿Prefieres OXXO? <b>Paga tu ficha hoy mismo</b>: el acceso llega cuando se acredita el pago (1–2 días).</div>
+    <div class="paynote" style="max-width:640px;margin:18px auto 0;background:#FFF4F7;border:2px dashed #E0457B;border-radius:14px;padding:14px 16px;font-size:15.5px;font-weight:600;line-height:1.45">💳 <b>Paga con tarjeta o Mercado Pago y empieza hoy:</b> el acceso te llega al correo en minutos.<br>🏪 ¿Prefieres OXXO? <b>Paga tu ficha hoy mismo</b>: el acceso llega cuando se acredita el pago (1–2 días).</div>
     <div class="secure"><span>🔒 Pago 100% seguro con Hotmart</span><span>⚡ Acceso inmediato</span><span>🛡️ Garantía 7 días</span></div>
   </div>
 </section>
