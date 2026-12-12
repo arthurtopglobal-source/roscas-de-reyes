@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Espere! Oferta única - Despensa Livre</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--o:#FF5A1F;--m:#F0246E;--grad:linear-gradient(115deg,#FF7A1A 0%,#FF4D2E 45%,#F0246E 100%);--night:#170B26;--ink:#1A1424;--ink-2:#4B4458;--mute:#857E93;--line:#EFE9E4;--bg:#FFF9F4;--green:#18C964;--sun:#FFC22E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+.bar{background:var(--grad);color:#fff;text-align:center;font-weight:700;font-size:14px;padding:10px 14px}
+.steps{display:flex;justify-content:center;gap:8px;font-size:12px;font-weight:600;color:var(--mute);padding:14px}
+.steps b{color:var(--green)}
+.wrap{max-width:620px;margin:0 auto;padding:6px 18px 50px}
+h1{font-size:clamp(27px,6.6vw,40px);font-weight:900;line-height:1.15;text-align:center;letter-spacing:-.02em}
+h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{text-align:center;color:var(--ink-2);margin:14px auto 22px;max-width:520px}
+.covers{display:flex;justify-content:center;margin:8px 0 26px}
+.covers img{width:22%;max-width:118px;border-radius:10px;box-shadow:0 14px 30px -14px rgba(23,11,38,.45);margin:0 -10px;border:3px solid #fff}
+.covers img:nth-child(2),.covers img:nth-child(4){transform:translateY(10px)}
+.card{background:#fff;border-radius:22px;padding:22px;box-shadow:0 1px 2px rgba(23,11,38,.05),0 12px 32px -14px rgba(23,11,38,.18)}
+.card li{list-style:none;display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.card li:last-child{border:0}
+.card li span{flex:none;width:28px;height:28px;border-radius:50%;background:var(--grad);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center}
+.card li b{display:block;font-size:15px}
+.card li small{color:var(--mute);font-size:13px}
+.price{text-align:center;margin:26px 0 8px}
+.price s{color:var(--mute);font-size:15px}
+.price strong{display:block;font-size:44px;font-weight:900;letter-spacing:-.02em;line-height:1.1}
+.price small{color:var(--ink-2);font-size:13px}
+.cta{margin:18px 0 6px;text-align:center}
+cakto-upsell-accept::part(button){width:100%;max-width:520px;font-family:Poppins,sans-serif;font-weight:800;font-size:17px;border-radius:14px;padding:18px 16px}
+cakto-upsell-reject::part(button){font-family:Poppins,sans-serif;font-size:13px;color:#857E93}
+.note{text-align:center;font-size:12.5px;color:var(--mute);margin-top:14px}
+</style>
+</head>
+<body>
+<div class="bar">⚠️ Sua compra foi aprovada! Não feche esta página.</div>
+<div class="steps"><b>✓ Pedido confirmado</b> › <span>Oferta única</span> › <span>Acesso</span></div>
+<main class="wrap">
+  <h1>Espere! Leve os <em>5 bônus</em> por só R$ 9,90</h1>
+  <p class="sub">Essa oferta só aparece agora, uma única vez. Junte os 5 materiais extras ao seu guia e tenha o kit completo.</p>
+
+  <div class="covers">
+    <img src="img/bonus/capa-02.jpg" alt="Doce da Noite em 5 Minutos">
+    <img src="img/bonus/capa-03.jpg" alt="Kit Festa Sem Açúcar">
+    <img src="img/bonus/capa-04.jpg" alt="Guia dos Rótulos Traiçoeiros">
+    <img src="img/bonus/capa-05.jpg" alt="Lista de Compras Econômica">
+    <img src="img/bonus/capa-06.jpg" alt="Mapa das Substituições">
+  </div>
+
+  <ul class="card">
+    <li><span>1</span><div><b>Doce da Noite em 5 Minutos</b><small>8 receitas de uma porção, sem forno, para a vontade de doce à noite.</small></div></li>
+    <li><span>2</span><div><b>Kit Festa Sem Açúcar</b><small>Bolo de aniversário, docinhos e salgadinhos, com cronograma da festa.</small></div></li>
+    <li><span>3</span><div><b>Guia dos Rótulos Traiçoeiros</b><small>Os nomes que o açúcar, o glúten e a lactose usam no mercado.</small></div></li>
+    <li><span>4</span><div><b>Lista de Compras Econômica</b><small>O que comprar no primeiro mês e onde gastar menos.</small></div></li>
+    <li><span>5</span><div><b>Mapa das Substituições</b><small>Transforme qualquer receita da família em sem açúcar, sem glúten e sem lactose.</small></div></li>
+  </ul>
+
+  <div class="price">
+    <strong>R$ 9,90</strong>
+    <small>pagamento único · acesso imediato na mesma área de membros</small>
+  </div>
+
+  <div class="cta">
+    <cakto-upsell-buttons>
+      <cakto-upsell-accept
+        bg-color="#18C964"
+        text-color="#ffffff"
+        upsell-accept-url="members_area"
+        offer-id="kau5tai"
+        app-base-url="https://app.cakto.com.br"
+        offer-type="upsell"
+        upsell-reject-url="members_area"
+      >
+        SIM! QUERO OS 5 BÔNUS POR R$ 9,90
+      </cakto-upsell-accept>
+      <cakto-upsell-reject
+        upsell-reject-url="members_area"
+      >
+        Não, obrigado. Quero só o guia básico.
+      </cakto-upsell-reject>
+    </cakto-upsell-buttons>
+  </div>
+  <p class="note">Um clique: usamos o mesmo pagamento da sua compra. No Pix, um novo código é gerado.</p>
+</main>
+<script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+</body>
+</html>
