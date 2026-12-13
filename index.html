@@ -3,728 +3,567 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Despensa Livre · Bolos e doces sem açúcar, sem glúten e sem lactose</title>
-<meta name="description" content="Bolos e doces sem açúcar que ficam fofos, cremosos e com gosto de doce de verdade. 3 Misturas-Mestras + 60 receitas.">
-<meta name="theme-color" content="#FF4D2E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<title>Despensa Livre: 60 receitas de bolos, doces e pães sem açúcar adicionado</title>
+<meta name="description" content="Bolo fofinho com cobertura escorrendo e nem uma colher de açúcar. 60 receitas e 3 Misturas-Mestras, também sem glúten e sem lactose. A partir de R$ 17,90.">
+<meta name="theme-color" content="#2A130C">
+<link rel="canonical" href="https://dulceemprendedora.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bolo fofinho, cobertura escorrendo e nem uma colher de açúcar">
+<meta property="og:description" content="60 receitas sem açúcar adicionado, sem glúten e sem lactose, feitas com 3 misturas que você guarda na despensa.">
+<meta property="og:image" content="https://dulceemprendedora.com/img/v2/og.jpg">
+<meta property="og:url" content="https://dulceemprendedora.com/">
+<link rel="preload" href="fontes/caprasimo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fontes/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Caprasimo;src:url(fontes/caprasimo.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Figtree;src:url(fontes/figtree.woff2) format('woff2');font-weight:400 900;font-display:swap}
 :root{
-  /* Paleta: laranja-tomate → magenta (apetite + energia), noite ameixa (contraste premium), verde CTA, amarelo-mel destaque */
-  --o:#FF5A1F; --m:#F0246E; --grad:linear-gradient(115deg,#FF7A1A 0%,#FF4D2E 45%,#F0246E 100%);
-  --soft:#FFEDE4; --ink-brand:#C2311A;
-  --night:#170B26; --night-2:#24123A; --night-3:#33204F;
-  --sun:#FFC22E; --green:#18C964; --green-2:#0B9F4C; --green-soft:#E5FAEE;
-  --ink:#1A1424; --ink-2:#4B4458; --mute:#857E93; --line:#EFE9E4;
-  --bg:#FFF9F4; --card:#fff; --red:#E8384F; --red-soft:#FFF0F1;
-  --r:22px;
-  --shadow:0 1px 2px rgba(23,11,38,.05),0 12px 32px -14px rgba(23,11,38,.18);
-  --glow:0 30px 70px -28px rgba(255,77,46,.55);
+  --choco:#2A130C; --cacau:#4A2415; --calda:#8C3D12; --caramelo:#C4661A; --mel:#F2B544;
+  --baunilha:#F9E6BD; --creme:#FFF7E9; --papel:#FFFDF8;
+  --texto:#3B211A; --suave:#73564A; --linha:#EBD9BC;
+  --cta:#15803D; --cta-escuro:#0E5F2C;
+  --titulo:Caprasimo,'Cooper Black',Georgia,serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:Poppins,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:86px}
-img{max-width:100%;height:auto;display:block}
-a{color:inherit}
-h1,h2,h3{line-height:1.15;letter-spacing:-.025em}
-h1{font-size:clamp(31px,7.8vw,56px);font-weight:900}
-h2{font-size:clamp(26px,6vw,40px);font-weight:800}
-h3{font-size:17px;font-weight:700;letter-spacing:-.01em}
-.hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.mark{background:linear-gradient(transparent 58%,rgba(255,194,46,.55) 58%);padding:0 2px}
-.c{max-width:660px;margin:0 auto;padding:0 18px}
-.cw{max-width:1120px;margin:0 auto;padding:0 18px}
+body{font-family:Figtree,system-ui,sans-serif;background:var(--creme);color:var(--texto);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--titulo);font-weight:400;color:var(--choco);line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(32px,9.1vw,66px)}
+h2{font-size:clamp(30px,7.8vw,50px)}
+h3{font-size:22px;line-height:1.15}
+p{text-wrap:pretty}
+b{font-weight:700}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.n{max-width:700px;margin:0 auto;padding:0 20px}
 section{padding:68px 0}
-.kicker{display:block;text-align:center;font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--o);margin-bottom:10px}
-.title{text-align:center;margin-bottom:28px}
-.lead-c{text-align:center;color:var(--ink-2);margin:-14px auto 28px;max-width:520px}
+.sub{color:var(--suave);font-size:18px;margin-top:14px;max-width:600px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--mel);outline-offset:3px}
+@media(min-width:900px){section{padding:104px 0}.sub{font-size:19px}}
 
-/* seções escuras */
-.dark{background:radial-gradient(120% 80% at 50% 0%,var(--night-3) 0%,var(--night) 60%);color:#F3EEF8}
-.dark .kicker{color:#FFB08A}
-.dark .lead-c{color:#C9BFD6}
+/* topo de chocolate escorrendo */
+.topo{background:var(--choco);color:var(--baunilha);text-align:center;padding:12px 20px 2px;position:relative;z-index:2}
+.topo b{font-family:var(--titulo);font-weight:400;font-size:20px;color:#fff}
+.topo span{font-size:13.5px;margin-left:8px}
+.calda{display:block;width:100%;height:31px;color:var(--choco);margin:-1px 0 -30px;position:relative;z-index:2;pointer-events:none}
+@media(min-width:900px){.calda{height:52px;margin-bottom:-52px}}
 
-.preview{background:#000;color:#FFD15C;font-size:12.5px;font-weight:600;text-align:center;padding:8px 14px}
-.preview b{color:#fff}
+/* botão */
+.btn{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:64px;background:var(--cta);color:#fff;text-decoration:none;text-align:center;font-weight:800;font-size:19px;line-height:1.2;padding:14px 20px;border-radius:14px;box-shadow:0 5px 0 var(--cta-escuro);transition:transform .12s,box-shadow .12s,background .12s}
+.btn small{font-size:14px;font-weight:600;margin-top:3px}
+.btn:hover{background:#178C43}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--cta-escuro)}
+.btn.claro{background:transparent;color:var(--choco);box-shadow:inset 0 0 0 2px var(--choco)}
+.btn.claro:hover{background:var(--baunilha)}
+.cta{max-width:460px;margin:34px auto 0}
+.linha{font-size:14.5px;color:var(--suave);text-align:center;margin-top:14px}
 
-.urg{position:sticky;top:0;z-index:60;background:var(--grad);color:#fff;font-size:13.5px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:10px;padding:9px 12px;box-shadow:0 6px 22px -10px rgba(240,36,110,.8)}
-.timer{background:#fff;color:var(--ink-brand);font-weight:800;border-radius:8px;padding:3px 8px;font-variant-numeric:tabular-nums;white-space:nowrap}
+/* 1. abertura */
+.hero{padding:36px 0 34px}
+.hero .w{display:grid;gap:15px}
+.hero .foto{position:relative;margin:0 -20px}
+.hero .foto img{width:100%;aspect-ratio:5/3;object-fit:cover;object-position:50% 30%}
+.hero h1 em{font-style:normal;color:var(--calda)}
+.hero .sub{margin:0;color:var(--texto);font-size:17px;line-height:1.45}
+.hero .cta{margin:2px 0 0;max-width:none}
+.hero .linha{text-align:left}
+@media(max-width:899px){.hero .sub{order:1}} /* no celular o botão vem antes do texto, para caber na primeira tela */
+@media(min-width:900px){
+  .hero{padding:96px 0 84px}
+  .hero .w{grid-template-columns:1.08fr 1fr;grid-template-rows:auto auto auto 1fr;column-gap:60px;row-gap:22px;align-items:start}
+  .hero .foto{grid-column:2;grid-row:1/5;margin:0}
+  .hero .foto img{aspect-ratio:4/5;border-radius:20px;object-position:center}
+  .hero .cta{max-width:440px;width:100%}
+  .hero .sub{font-size:20px}
+  .hero h1{font-size:60px}
+}
 
-.top{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px 0 4px}
-.logo{font-weight:900;font-size:21px;letter-spacing:-.03em}
-.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.tagpill{font-size:11px;font-weight:600;color:var(--mute);background:#fff;border:1px solid var(--line);border-radius:99px;padding:3px 10px}
+/* números */
+.fatos{background:var(--baunilha);padding:24px 0}
+.fatos ul{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.fatos li+li{border-left:1px solid #E3C88E}
+.fatos b{display:block;font-family:var(--titulo);font-weight:400;font-size:clamp(34px,10vw,52px);line-height:1;color:var(--calda)}
+.fatos span{font-size:15.5px;font-weight:600}
 
-/* HERO */
-.hero{padding:20px 0 50px;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-120px;background:radial-gradient(circle,rgba(255,122,26,.20),transparent 65%);pointer-events:none}
-.hero-grid{display:grid;gap:26px;align-items:center;position:relative}
-@media(min-width:900px){.hero-grid{grid-template-columns:1.05fr 1fr;gap:56px}.hero .txt{text-align:left}.hero .trust{justify-content:flex-start}}
-.hero .txt{text-align:center}
-.badge{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow);font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:99px;padding:6px 14px;margin-bottom:16px}
-.badge i{width:8px;height:8px;border-radius:50%;background:var(--o);box-shadow:0 0 0 4px rgba(255,90,31,.2);animation:ping 1.6s infinite}
-@keyframes ping{50%{box-shadow:0 0 0 7px rgba(255,90,31,0)}}
-.hero p.lead{font-size:17px;color:var(--ink-2);margin:16px 0 22px}
-.hero-media{position:relative;border-radius:28px;overflow:hidden;box-shadow:var(--glow)}
-.hero-media img{aspect-ratio:4/3.4;object-fit:cover;width:100%}
-.chips{position:absolute;top:14px;left:14px;right:14px;display:flex;flex-wrap:wrap;gap:8px}
-.chip{background:rgba(255,255,255,.93);backdrop-filter:blur(8px);border-radius:99px;padding:6px 12px;font-size:12.5px;font-weight:600;box-shadow:0 4px 14px -6px rgba(0,0,0,.3)}
-.float-card{position:absolute;left:14px;right:14px;bottom:14px;background:#fff;border-radius:18px;padding:13px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 18px 40px -16px rgba(0,0,0,.45)}
-.float-card .ic{flex:0 0 44px;height:44px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:22px}
-.float-card b{display:block;font-size:14.5px}
-.float-card small{color:var(--mute);font-size:12.5px}
+/* 2. vitrine */
+.vitrine{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+.vitrine figure{position:relative;overflow:hidden;border-radius:14px;background:var(--choco)}
+.vitrine img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+.vitrine .g{grid-column:1/-1}
+.vitrine .g img{aspect-ratio:5/4}
+.vitrine figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 14px 12px;color:#fff;background:linear-gradient(transparent,rgba(30,10,4,.86));font-weight:700;font-size:16.5px;line-height:1.2}
+.vitrine figcaption span{display:block;font-weight:500;font-size:14px;margin-top:3px;color:var(--baunilha)}
+.vitrine .g figcaption{font-size:21px}
+@media(min-width:900px){
+  .vitrine{grid-template-columns:repeat(4,1fr);gap:16px}
+  .vitrine .g{grid-column:span 2;grid-row:span 2}
+  .vitrine .g img{aspect-ratio:auto}
+}
+.legenda{font-size:14px;color:var(--suave);margin-top:14px}
 
-/* BOTÕES */
-.btn{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:linear-gradient(180deg,#22DB74,var(--green-2));color:#fff;text-decoration:none;font-weight:800;font-size:17px;text-transform:uppercase;padding:19px 20px;border-radius:16px;box-shadow:0 12px 26px -8px rgba(11,159,76,.7),inset 0 -3px 0 rgba(0,0,0,.14);transition:transform .15s,box-shadow .15s;text-align:center;line-height:1.25}
-.btn:hover{transform:translateY(-2px)}
-.btn .arr{transition:transform .2s}
-.btn:hover .arr{transform:translateX(4px)}
-.btn small{display:block;font-size:12px;font-weight:600;text-transform:none;opacity:.92}
-.btn.pulse:after{content:"";position:absolute;inset:-4px;border-radius:20px;border:3px solid rgba(24,201,100,.45);animation:ring 2s infinite}
-@keyframes ring{0%{opacity:1;transform:scale(.98)}100%{opacity:0;transform:scale(1.06)}}
-.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin-top:12px;font-size:12.5px;color:var(--mute);font-weight:500}
-.dark .trust{color:#B9AEC8}
+/* 3. problema */
+.escuro{background:var(--choco);color:#F0DCC8}
+.escuro h2,.escuro h3{color:#fff}
+.escuro .sub{color:#E2C9B2}
+.causas{margin-top:34px;display:grid;gap:26px}
+.causas li{border-top:1px solid #6B4030;padding-top:20px}
+.causas h3{color:var(--mel);margin-bottom:6px}
+.virada{margin-top:44px;font-family:var(--titulo);font-size:clamp(24px,6.4vw,36px);line-height:1.2;color:#fff;text-wrap:balance}
+.virada em{font-style:normal;color:var(--mel)}
+@media(min-width:900px){.causas{grid-template-columns:repeat(3,1fr);gap:40px}}
 
-.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);border:1px solid rgba(23,11,38,.05)}
+/* 4. misturas */
+.potes{display:grid;gap:16px;margin-top:36px}
+.pote{background:var(--papel);border:1px solid var(--linha);border-radius:18px;padding:20px;display:grid;grid-template-columns:104px 1fr;gap:4px 18px;align-items:start}
+.pote svg{width:104px;height:auto;grid-row:1/3}
+.pote .qt{font-size:15.5px;margin-top:6px}
+.pote .qt b{font-family:var(--titulo);font-weight:400;font-size:36px;line-height:1;color:var(--calda);display:block}
+.pote .d{grid-column:1/-1;font-size:16px;margin-top:12px}
+.pote .d p+p{margin-top:8px}
+@media(min-width:900px){.potes{grid-template-columns:repeat(3,1fr);gap:22px}.pote{padding:28px}.pote,.pote svg{align-content:start}}
+.conta{margin-top:20px;background:var(--baunilha);border-radius:18px;padding:24px 22px;font-size:17.5px}
+.conta b{color:var(--calda)}
+@media(min-width:900px){.conta{padding:30px 34px;font-size:20px}}
+.passos{margin-top:48px;display:grid;gap:22px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;padding-left:58px}
+.passos li:before{content:counter(p);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;background:var(--choco);color:#fff;font-family:var(--titulo);font-size:21px;display:grid;place-items:center}
+.passos h3{margin-bottom:4px}
+@media(min-width:900px){.passos{grid-template-columns:repeat(3,1fr);gap:40px}.passos li{padding:56px 0 0}}
 
-/* DOR (escura) */
-.pain-grid{display:grid;gap:10px}
-.pain{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:16px 18px;font-size:15.5px;color:#DCD3E6}
-.pain .e{flex:0 0 40px;height:40px;border-radius:12px;background:rgba(232,56,79,.16);display:grid;place-items:center;font-size:19px}
-.pain b{color:#fff}
-.punch{margin-top:22px;text-align:center;font-size:clamp(20px,4.8vw,26px);font-weight:800;line-height:1.3;color:#fff}
-.punch span{color:var(--sun)}
+/* 5. cardápio */
+.cardapio{background:var(--papel)}
+.cardapio details{border-bottom:2px solid var(--choco)}
+.cardapio details:first-of-type{border-top:2px solid var(--choco);margin-top:32px}
+.cardapio summary,.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}
+.cardapio summary{padding:20px 0;font-family:var(--titulo);font-size:26px;color:var(--choco)}
+.cardapio summary span{font-family:Figtree,sans-serif;font-size:15px;font-weight:700;color:var(--calda);white-space:nowrap}
+.cardapio details[open] .abre{display:none}.cardapio details:not([open]) .fecha{display:none}
+.cardapio ul{padding:0 0 22px;columns:1}
+@media(min-width:760px){.cardapio ul{columns:2;column-gap:56px}}
+.cardapio li{display:flex;align-items:baseline;gap:8px;padding:6px 0;break-inside:avoid;font-size:16.5px}
+.cardapio li i{flex:1;min-width:14px;border-bottom:2px dotted #D3B98F;transform:translateY(-4px)}
+.cardapio li span{font-size:14.5px;color:var(--suave);white-space:nowrap}
 
-/* CALCULADORA */
-.calc{margin-top:30px;background:#fff;color:var(--ink);border-radius:24px;padding:22px 20px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
-.calc h3{font-size:19px;text-align:center}
-.calc .sub{text-align:center;font-size:13.5px;color:var(--mute);margin:4px 0 18px}
-.rng{margin-bottom:16px}
-.rng label{display:flex;justify-content:space-between;gap:10px;font-size:14px;font-weight:600;margin-bottom:6px}
-.rng label b{color:var(--o);font-size:16px;white-space:nowrap}
-.rng input{width:100%;accent-color:var(--o);height:28px}
-.loss{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
-.loss div{background:var(--red-soft);border:1px solid #FBD0D5;border-radius:16px;padding:12px;text-align:center}
-.loss small{display:block;font-size:12px;font-weight:600;color:#9B3A47}
-.loss b{font-size:24px;font-weight:900;color:var(--red);letter-spacing:-.03em}
-.loss .yr{grid-column:1/-1;background:linear-gradient(120deg,#FFE3E6,#FFEEDF)}
-.loss .yr b{font-size:34px}
-.vs-price{margin-top:12px;text-align:center;font-size:14.5px;color:var(--ink-2)}
-.vs-price b{color:var(--green-2)}
-.calc .foot{font-size:11.5px;color:var(--mute);text-align:center;margin-top:8px}
+/* 6. por dentro */
+.paginas{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:30px 20px 24px;scrollbar-width:thin;scrollbar-color:var(--caramelo) transparent}
+.paginas figure{flex:0 0 min(70vw,290px);scroll-snap-align:center}
+.paginas img{width:100%;border-radius:6px;border:1px solid var(--linha);box-shadow:0 12px 26px -14px rgba(42,19,12,.5)}
+.paginas figcaption{font-size:15px;margin-top:14px;line-height:1.4}
+.paginas b{display:block;color:var(--choco)}
+@media(min-width:1200px){.paginas{padding-left:calc((100vw - 1080px)/2);padding-right:calc((100vw - 1080px)/2)}}
 
-/* CULPADO */
-.why{display:grid;gap:12px}
-.why .card{padding:18px 20px;display:flex;gap:14px}
-.why .x{flex:0 0 38px;height:38px;border-radius:11px;background:var(--red-soft);color:var(--red);display:grid;place-items:center;font-weight:900;font-size:17px}
-.why p{font-size:14.5px;color:var(--ink-2);margin-top:3px}
-.media-card{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
-.media-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
-.media-card .cap{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-radius:99px;padding:7px 14px;font-size:13px;font-weight:600}
-.mix{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
-.mix div{border-radius:18px;padding:16px 8px;text-align:center;color:#fff;font-weight:700;font-size:14px;line-height:1.3}
-.mix b{display:block;font-size:26px;font-weight:900;line-height:1}
-.mix span{display:block;font-size:11.5px;font-weight:500;opacity:.92;margin-top:4px}
-.mix div:nth-child(1){background:linear-gradient(150deg,#FF8A2B,#FF5A1F)}
-.mix div:nth-child(2){background:linear-gradient(150deg,#FF5A5A,#F0246E)}
-.mix div:nth-child(3){background:linear-gradient(150deg,#B13BD6,#6A2BD9)}
+/* 7. bônus */
+.bonus{background:var(--baunilha)}
+.lista-bonus{display:grid;gap:14px;margin-top:34px}
+.lista-bonus li{background:var(--papel);border-radius:18px;padding:18px;display:grid;grid-template-columns:104px 1fr;gap:18px;align-items:center}
+.lista-bonus img,.capas img{border-radius:3px 8px 8px 3px;box-shadow:-3px 0 0 #120818,0 14px 24px -12px rgba(42,19,12,.65)}
+.lista-bonus small{font-size:14px;font-weight:700;color:var(--calda)}
+.lista-bonus h3{margin:2px 0 6px;font-size:21px}
+.lista-bonus p{font-size:15.5px;line-height:1.45}
+.lista-bonus .util{margin-top:7px;font-weight:700;color:var(--choco)}
+@media(min-width:900px){.lista-bonus{grid-template-columns:1fr 1fr;gap:20px}.lista-bonus li{grid-template-columns:150px 1fr;padding:24px;gap:26px}.lista-bonus p{font-size:16.5px}.lista-bonus h3{font-size:25px}}
 
-/* COMPARAÇÃO */
-.vs{overflow:hidden}
-.vs-row{display:grid;grid-template-columns:1fr 1fr}
-.vs-row>div{padding:14px 16px;font-size:14px;border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:flex-start}
-.vs-row:last-child>div{border-bottom:0}
-.vs-row>div:first-child{color:var(--ink-2)}
-.vs-row>div:first-child:before{content:"✕";color:var(--red);font-weight:800}
-.vs-row>div:last-child{background:#FFF4EC;font-weight:600}
-.vs-row>div:last-child:before{content:"✓";color:var(--green);font-weight:900}
-.vs-head>div{font-size:12px!important;font-weight:800!important;letter-spacing:.1em;text-transform:uppercase;justify-content:center;padding:14px!important}
-.vs-head>div:before{display:none}
-.vs-head>div:first-child{background:#F4F1F6}
-.vs-head>div:last-child{background:var(--grad)!important;color:#fff!important}
+/* 8. pacote */
+.capas{display:flex;justify-content:center;align-items:flex-end;margin:40px auto 8px;max-width:820px}
+.capas img{width:15%;margin:0 -2.2%;position:relative;flex:none}
+.capas img:nth-child(4){width:29%;z-index:5}
+.capas img:nth-child(3),.capas img:nth-child(5){width:20%;z-index:4}
+.capas img:nth-child(2),.capas img:nth-child(6){width:16%;z-index:3}
+.recebe{margin-top:36px}
+.recebe li{display:flex;justify-content:space-between;gap:18px;padding:14px 0;border-bottom:1px solid var(--linha);line-height:1.35}
+.recebe li span:last-child{font-weight:700;color:var(--calda);text-align:right;flex:0 0 auto;max-width:44%}
 
-/* GALERIA */
-.gal{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.gal .card{overflow:hidden}
-.gal img{aspect-ratio:1/1;object-fit:cover;width:100%}
-.gal .card div{padding:12px 14px}
-.gal small{color:var(--mute);font-size:12.5px;display:block;line-height:1.4;margin-top:2px}
-.gal .card:first-child,.gal .card:last-child{grid-column:1/-1}
-.gal .card:first-child img,.gal .card:last-child img{aspect-ratio:16/9}
-@media(min-width:900px){.gal{grid-template-columns:repeat(4,1fr)}.gal .card:first-child,.gal .card:last-child{grid-column:auto}.gal .card:first-child img,.gal .card:last-child img{aspect-ratio:1/1}}
+/* 9. planos */
+.planos{background:var(--choco);color:#F0DCC8}
+.planos h2{color:#fff}.planos .sub{color:#E2C9B2}
+.par{display:grid;gap:22px;margin-top:38px;align-items:start}
+@media(min-width:900px){.par{grid-template-columns:1.25fr 1fr;gap:28px;align-items:center}}
+.plano{background:var(--creme);color:var(--texto);border-radius:22px;padding:26px 20px}
+.plano.top{background:var(--papel);box-shadow:0 0 0 5px var(--mel);padding-top:0;overflow:hidden}
+.faixa{background:var(--mel);color:var(--choco);font-weight:800;text-align:center;margin:0 -20px 24px;padding:9px 14px;font-size:16px}
+.plano h3{font-size:30px}
+.plano .desc{color:var(--suave);font-size:16px;margin-top:4px}
+.preco{display:flex;align-items:flex-start;font-family:var(--titulo);color:var(--choco);line-height:.9;margin:20px 0 10px}
+.preco i{font-style:normal;font-size:24px;margin:6px 6px 0 0}
+.preco strong{font-weight:400;font-size:82px}
+.preco sup{font-size:34px;margin-top:4px;vertical-align:baseline}
+.basico .preco strong{font-size:60px}.basico .preco sup{font-size:27px}
+.real{background:var(--baunilha);border-radius:12px;padding:14px 16px;font-size:15.5px;line-height:1.45;margin:14px 0 4px}
+.tem{margin:18px 0 22px}
+.tem li{position:relative;padding:8px 0 8px 32px;font-size:16.5px;line-height:1.35;border-bottom:1px solid var(--linha)}
+.tem li:last-child{border:0}
+.tem li:before{content:"";position:absolute;left:4px;top:12px;width:13px;height:7px;border-left:3px solid var(--cta);border-bottom:3px solid var(--cta);transform:rotate(-45deg)}
+.tem .nao{color:var(--suave)}
+.tem .nao:before{width:14px;height:0;top:18px;border-left:0;border-bottom:3px solid #B79E86;transform:none}
+.paga{text-align:center;font-size:14.5px;color:var(--suave);margin-top:16px}
+@media(min-width:900px){.plano{padding:34px}.plano.top{padding-top:0}.faixa{margin:0 -34px 28px}}
 
-/* DEPOIMENTOS */
-.ai-note{display:flex;gap:10px;align-items:flex-start;background:#FFF8E1;border:1.5px solid #F5C843;color:#6E5300;border-radius:14px;padding:12px 14px;font-size:13px;font-weight:600;margin-bottom:18px}
-.carousel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 18px 18px;margin:0 -18px;scrollbar-width:none}
-.carousel::-webkit-scrollbar{display:none}
-.rev{flex:0 0 84%;max-width:340px;scroll-snap-align:center;padding:20px;position:relative}
-@media(min-width:900px){.rev{flex-basis:31%}}
-.rev .ai{position:absolute;top:14px;right:14px;font-size:10.5px;font-weight:800;background:#FFF3C4;color:#8A6400;border:1px solid #F0C23B;border-radius:99px;padding:3px 8px}
-.rev .who{display:flex;gap:12px;align-items:center;margin-bottom:10px}
-.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px}
-.rev .nm{font-weight:700;font-size:14.5px;line-height:1.2}
-.rev .meta{font-size:12px;color:var(--mute)}
-.stars{color:var(--sun);letter-spacing:2px;font-size:15px}
-.rev p{font-size:14.5px;color:var(--ink-2);margin-top:6px}
-.dots{display:flex;justify-content:center;gap:10px}
-.dots button{width:40px;height:40px;border-radius:50%;border:1.5px solid #FFC9B5;background:#fff;color:var(--o);font-size:18px;cursor:pointer}
-.disc{text-align:center;font-size:12px;color:var(--mute);margin-top:10px}
-.banner{position:relative;border-radius:var(--r);overflow:hidden;margin-top:28px;box-shadow:var(--shadow)}
-.banner img{aspect-ratio:4/3;object-fit:cover;width:100%}
-.banner .ov{position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(23,11,38,.88));display:flex;flex-direction:column;justify-content:flex-end;padding:22px;color:#fff}
-.banner h3{font-size:24px;font-weight:800}
-.banner p{font-size:14.5px;opacity:.92}
+/* 10. garantia */
+.gar{display:grid;gap:26px;justify-items:center;text-align:center}
+.selo{width:176px;height:176px}
+@media(min-width:760px){.gar{grid-template-columns:210px 1fr;text-align:left;align-items:center;gap:48px;justify-items:start}.selo{width:210px;height:210px}}
 
-/* PRA QUEM É */
-.who-grid{display:grid;gap:12px;max-width:900px;margin:0 auto}
-@media(min-width:760px){.who-grid{grid-template-columns:1fr 1fr}}
-.who-box{padding:20px}
-.who-box h3{margin-bottom:10px}
-.who-box li{list-style:none;display:flex;gap:10px;font-size:14.5px;color:var(--ink-2);padding:6px 0}
-.who-box.yes{border:2px solid #A6E8C2}
-.who-box.yes h3{color:var(--green-2)}
-.who-box.yes li:before{content:"✓";color:var(--green);font-weight:900}
-.who-box.no{background:#FBF8FC}
-.who-box.no h3{color:var(--mute)}
-.who-box.no li:before{content:"✕";color:var(--red);font-weight:900}
+/* 11. dúvidas */
+.faq{background:var(--papel)}
+.faq details{border-bottom:1px solid var(--linha)}
+.faq details:first-of-type{margin-top:26px}
+.faq summary{padding:19px 0;font-weight:700;font-size:18px;line-height:1.3;color:var(--choco)}
+.faq summary:after{content:"+";font-size:28px;line-height:1;font-weight:500;color:var(--caramelo);flex:none}
+.faq details[open] summary:after{content:"–"}
+.faq details p{padding:0 30px 20px 0}
 
-/* TIMELINE */
-.tl{position:relative;padding-left:34px}
-.tl:before{content:"";position:absolute;left:11px;top:10px;bottom:10px;width:3px;border-radius:3px;background:linear-gradient(#FFD2B8,var(--m))}
-.tl .card{padding:18px 20px;margin-bottom:14px;position:relative}
-.tl .card:before{content:"";position:absolute;left:-30px;top:22px;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid var(--o)}
-.tl .card:last-child:before{background:var(--m);border-color:var(--m)}
-.tl small{font-size:11.5px;font-weight:800;letter-spacing:.12em;color:var(--o);text-transform:uppercase}
-.tl p{font-size:14.5px;color:var(--ink-2);margin-top:4px}
+/* 12. fechamento */
+.fim{position:relative;background:var(--choco);color:#F6E6D4;padding:0}
+.fim .foto img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.fim .txt{padding:40px 20px 60px}
+.fim h2{color:#fff}
+.fim p{margin-top:16px;font-size:18px}
+.fim .linha{color:#E2C9B2;font-size:14.5px}
+@media(min-width:900px){.fim{display:grid;grid-template-columns:1fr 1fr;align-items:center}.fim .foto img{height:100%;min-height:600px;aspect-ratio:auto}.fim .foto{height:100%}.fim .txt{padding:70px 60px;max-width:640px}.fim .cta{margin-left:0}}
 
-/* STACK */
-.inc{padding:6px 0}
-.inc li{list-style:none;display:flex;gap:14px;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line)}
-.inc li:last-child{border:0}
-.inc .ic{flex:0 0 42px;height:42px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:20px}
-.inc .t{flex:1}
-.inc b{display:block;font-size:15px;line-height:1.3}
-.inc small{font-size:13px;color:var(--mute);line-height:1.4;display:block}
-.inc .v{font-size:13px;color:var(--mute);text-decoration:line-through;white-space:nowrap}
-.free{display:inline-block;background:linear-gradient(120deg,var(--sun),#FF8A1F);color:#fff;font-size:10.5px;font-weight:800;border-radius:6px;padding:2px 7px;margin-right:6px;vertical-align:2px}
-.new{background:linear-gradient(120deg,#B13BD6,#6A2BD9)}
-.total{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;background:#FFF4EC;border-radius:0 0 var(--r) var(--r);font-weight:700}
-.total s{color:var(--red);font-size:20px;font-weight:800}
-.note{text-align:center;font-size:13.5px;color:var(--ink-2);margin-top:14px}
-.note b{color:var(--o)}
+footer{background:#1D0C07;color:#CDB29C;font-size:14px;padding:34px 0 40px;text-align:center}
+footer p+p{margin-top:10px}
 
-/* NATAL */
-.xmas{overflow:hidden;border:2px solid #FFC9B5}
-.xmas img{aspect-ratio:16/10;object-fit:cover;width:100%}
-.xmas .in{padding:20px}
-.xmas .pill{display:inline-block;background:#C8102E;color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.06em;border-radius:99px;padding:4px 12px;margin-bottom:10px}
-.xmas .price-sm{display:inline-flex;gap:8px;align-items:baseline;background:var(--soft);border-radius:12px;padding:8px 14px;margin-top:12px;font-weight:700;color:var(--ink-brand)}
-.xmas .price-sm s{color:var(--mute);font-weight:500}
-
-/* OFERTA (escura) */
-.sum li{list-style:none;display:flex;justify-content:space-between;gap:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:13px 16px;margin-bottom:8px;font-size:14.5px;color:#D5CBE2}
-.sum li s{color:#FF8D99;white-space:nowrap;font-weight:600}
-.sum li.us{background:rgba(24,201,100,.14);border:1.5px solid rgba(24,201,100,.6);color:#fff;font-weight:700}
-.sum li.us span:last-child{color:#5CF0A0;font-weight:800;white-space:nowrap}
-/* PLANOS */
-.plans{display:grid;gap:18px;align-items:start}
-@media(min-width:760px){.plans{grid-template-columns:1.1fr 1fr}}
-.plan{position:relative;border-radius:26px;padding:30px 20px 22px;text-align:center;background:#fff;color:var(--ink)}
-.plan.pro{box-shadow:0 0 0 3px #FF6A2A,0 40px 80px -30px rgba(255,77,46,.75);padding-top:36px}
-.plan.basic{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#E9E2F1}
-.plan .tag{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--grad);color:#fff;font-size:12px;font-weight:800;letter-spacing:.08em;border-radius:99px;padding:7px 18px;white-space:nowrap}
-.pname{font-size:21px;font-weight:800;letter-spacing:-.02em}
-.pdesc{font-size:13.5px;color:var(--mute);margin-bottom:6px}
-.plan.basic .pdesc{color:#B3A8C2}
-.plan .old{color:var(--mute);font-size:16px}
-.plan .old s{color:var(--red)}
-.price.sm .big{font-size:64px}
-.price.sm .cur,.price.sm .cents{font-size:24px;margin-top:8px}
-.plan.basic .price .big{background:none;color:#fff;-webkit-text-fill-color:#fff}
-.plan.basic .price .cur,.plan.basic .price .cents{color:#fff}
-.plan.basic .perday{background:rgba(255,255,255,.1);color:#D5CBE2}
-.feat{text-align:left;margin:4px 0 16px}
-.feat li{list-style:none;position:relative;font-size:14.5px;padding:7px 0 7px 24px;border-bottom:1px dashed var(--line)}
-.feat li:last-child{border:0}
-.feat li:before{content:"✓";position:absolute;left:2px;top:7px;color:var(--green);font-weight:900}
-.plan.basic .feat li{border-color:rgba(255,255,255,.12)}
-.feat li.off-i{color:#8E84A0;text-decoration:line-through}
-.feat li.off-i:before{content:"✕";color:#8E84A0}
-.feat li.hot{background:#FFF1E6;border-radius:10px;padding:8px 12px;border:0;margin-top:4px}
-.feat li.hot:before{display:none}
-.btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.5);box-shadow:none;font-size:15px;padding:15px}
-.btn.ghost:hover{background:rgba(255,255,255,.08)}
-#oferta .pay{margin-top:18px}
-#oferta .pay span{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.12);color:#D5CBE2}
-/* ESCADINHA DE ANCORAGEM */
-.stair{margin-top:30px;text-align:center}
-.st-intro{font-size:15px;color:#D5CBE2;margin-bottom:14px}
-.st-intro b{color:#fff}
-.st{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:420px;margin:0 auto 8px;padding:12px 18px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);font-size:15px;color:#C9BFD6;opacity:.35;transform:translateX(-10px);transition:opacity .45s,transform .45s}
-.st s{font-size:22px;font-weight:800;color:#FF8D99;text-decoration-thickness:3px;white-space:nowrap}
-.st:nth-child(3) s{font-size:20px}.st:nth-child(4) s{font-size:18px}.st:nth-child(5) s{font-size:16px}
-.st.final{background:var(--grad);border:0;color:#fff;font-weight:700;padding:16px 20px;box-shadow:0 18px 40px -16px rgba(240,36,110,.8)}
-.st.final b{font-size:30px;font-weight:900;letter-spacing:-.03em;white-space:nowrap}
-.stair.go .st{opacity:1;transform:none}
-.stair.go .st:nth-child(3){transition-delay:.35s}.stair.go .st:nth-child(4){transition-delay:.7s}
-.stair.go .st:nth-child(5){transition-delay:1.05s}.stair.go .st:nth-child(6){transition-delay:1.5s}
-@media(prefers-reduced-motion:reduce){.st{opacity:1;transform:none}}
-.price-card{position:relative;border-radius:28px;padding:36px 20px 22px;margin-top:34px;text-align:center;background:#fff;color:var(--ink);box-shadow:0 0 0 3px #FF6A2A,0 40px 80px -30px rgba(255,77,46,.7)}
-.price-card .tag{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--grad);color:#fff;font-size:12px;font-weight:800;letter-spacing:.08em;border-radius:99px;padding:7px 18px;white-space:nowrap}
-.price-card .what{font-size:15px;font-weight:600;color:var(--ink-2)}
-.price-card .old{color:var(--mute);font-size:17px;margin-top:6px}
-.price-card .old s{color:var(--red)}
-.price{display:flex;justify-content:center;align-items:flex-start;font-weight:900;line-height:1;letter-spacing:-.04em;margin:6px 0 8px}
-.price .cur{font-size:26px;margin-top:12px;color:var(--o)}
-.price .big{font-size:92px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.price .cents{font-size:36px;margin-top:12px;color:var(--m)}
-.off{display:inline-block;background:var(--red);color:#fff;font-size:12.5px;font-weight:800;border-radius:8px;padding:3px 9px;margin-left:6px;vertical-align:2px}
-.perday{display:inline-block;background:var(--soft);color:var(--ink-brand);font-size:13.5px;font-weight:600;border-radius:99px;padding:5px 14px;margin-bottom:16px}
-.ends{font-size:13.5px;color:var(--ink-2);margin-bottom:16px}
-.ends b{color:var(--m)}
-.pay{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:14px}
-.pay span{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:12.5px;font-weight:600;color:var(--ink-2)}
-
-/* GARANTIA */
-.guar{display:flex;gap:18px;align-items:center;padding:22px;margin-top:20px;background:linear-gradient(120deg,#EFFCF4,#fff);color:var(--ink)}
-.seal{flex:0 0 96px;height:96px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;text-align:center;line-height:1;font-weight:800;font-size:11px;letter-spacing:.06em;box-shadow:0 0 0 5px #fff,0 0 0 8px var(--green),0 12px 24px -8px rgba(11,159,76,.6)}
-.seal b{display:block;font-size:34px}
-.guar p{font-size:14.5px;color:var(--ink-2);margin-top:4px}
-@media(max-width:420px){.guar{flex-direction:column;text-align:center}}
-
-.ph{border:2px dashed #CFC6D8;border-radius:var(--r);padding:20px;font-size:14px;color:var(--mute);background:#fff}
-
-/* FAQ */
-.faq details{background:#fff;border-radius:16px;margin-bottom:10px;box-shadow:var(--shadow)}
-.faq summary{list-style:none;cursor:pointer;padding:18px 54px 18px 20px;font-weight:600;font-size:15px;position:relative}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";position:absolute;right:16px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--soft);color:var(--o);display:grid;place-items:center;font-size:20px;font-weight:700;transition:.2s}
-.faq details[open] summary:after{transform:rotate(45deg)}
-.faq details p{padding:0 20px 18px;color:var(--ink-2);font-size:14.5px}
-
-/* DOIS CAMINHOS */
-.paths{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}
-.path{border-radius:20px;overflow:hidden;padding:10px 10px 16px}
-.path img{border-radius:14px;aspect-ratio:1/1;object-fit:cover;width:100%;margin-bottom:12px}
-.path h3{font-size:15px;padding:0 4px}
-.path p{font-size:13px;padding:2px 4px 0;line-height:1.45}
-.path.bad{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
-.path.bad img{filter:grayscale(1) brightness(.8)}
-.path.bad h3,.path.bad p{color:#9F93B0}
-.path.good-p{background:rgba(255,90,31,.14);border:2px solid #FF6A2A}
-.path.good-p h3{color:#FFB08A}.path.good-p p{color:#F1E6F7}
-
-footer{text-align:center;font-size:12px;color:var(--mute);padding:28px 18px 24px}
-footer a{color:var(--mute)}
-
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:12px;align-items:center;transform:translateY(110%);transition:transform .3s}
-.bar.show{transform:none}
-.bar .pr{line-height:1.1;white-space:nowrap;flex:0 0 auto}
-.bar .pr s,.bar .pr small{font-size:12px;color:var(--mute)}
-.bar .pr b{display:block;font-size:21px;font-weight:900;color:var(--o)}
-.bar .btn{padding:15px 14px;font-size:15px;border-radius:14px}
-@media(min-width:900px){.bar{justify-content:center}.bar .btn{max-width:360px}}
-
-.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
-.rv.on{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.btn.pulse:after,.badge i{animation:none}}
+/* barra fixa no celular */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--papel);border-top:1px solid var(--linha);box-shadow:0 -8px 24px -14px rgba(42,19,12,.5);padding:10px 16px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:14px;transform:translateY(120%);visibility:hidden;transition:transform .25s,visibility .25s}
+.barra.on{transform:none;visibility:visible}
+.barra div{line-height:1.1;font-size:13.5px;white-space:nowrap}
+.barra div b{display:block;font-family:var(--titulo);font-weight:400;font-size:23px;color:var(--choco)}
+.barra .btn{min-height:50px;font-size:17px;padding:8px 12px;box-shadow:0 3px 0 var(--cta-escuro)}
+@media(min-width:900px){.barra{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 
-<!-- ⚠️ REMOVER ANTES DE PUBLICAR -->
-<div class="preview">🧪 <b>PRÉVIA DE LAYOUT</b>: fotos e avaliações <b>geradas por IA</b>. Substitua por fotos e depoimentos reais antes de publicar.</div>
+<div class="topo"><b>Despensa Livre</b><span>por Dulce Emprendedora</span></div>
+<svg class="calda" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 0H1200V14C1180 14 1176 20 1172 30C1167 44 1148 44 1144 30C1140 16 1120 14 1096 14C1070 14 1066 26 1062 42C1057 62 1034 62 1030 42C1026 22 1010 12 980 12C940 12 930 18 924 26C917 36 900 35 896 25C892 16 870 12 840 12C800 12 796 28 791 44C786 60 764 59 760 43C756 25 742 13 706 13C660 13 652 16 646 24C639 33 622 32 618 23C613 14 590 12 556 12C520 12 514 24 509 37C503 53 482 52 478 36C474 20 458 12 424 12C380 12 372 17 366 25C359 35 342 34 338 24C333 15 310 12 280 12C246 12 240 28 235 45C230 61 208 60 204 44C200 25 186 13 150 13C112 13 108 18 103 28C97 40 78 39 74 27C70 16 50 13 0 13Z"/></svg>
 
-<div class="urg">🎄 Natal Sem Açúcar acaba em <span class="timer" id="t-top">--</span></div>
-
-<div class="cw top"><div class="logo">Despensa <span>Livre</span></div><span class="tagpill">by Dulce Emprendedora</span></div>
-
-<!-- HERO -->
-<header class="hero">
-  <div class="cw hero-grid">
-    <div class="txt">
-      <div class="badge"><i></i>Sem açúcar · sem glúten · sem lactose</div>
-      <h1>Bolo e doce todo dia. <span class="hl">Sem açúcar.</span> E ninguém percebe.</h1>
-      <p class="lead">Chega de doce diet com <b>gosto de remédio</b> e de bolo sem açúcar que sai <b>seco e borrachudo</b>. Com as <b>3 Misturas-Mestras</b>, seus bolos, brigadeiros e sobremesas saem fofos e cremosos <span class="mark">de primeira</span>, e a família inteira come junto.</p>
-      <a class="btn pulse" href="#oferta"><span>Quero meu doce sem açúcar<small>De <s>R$ 220</s> por a partir de R$ 17,90</small></span><span class="arr">→</span></a>
-      <div class="trust"><span>🔒 Pagamento seguro</span><span>⚡ Acesso na hora</span><span>🛡️ Garantia de 30 dias</span></div>
-    </div>
-    <div class="hero-media">
-      <img src="img/bolo.jpg" alt="Bolo sem açúcar fofo e úmido, fatiado" width="960" height="720">
-      <div class="chips"><span class="chip">🍬 Sem açúcar</span><span class="chip">🌾 Sem glúten</span><span class="chip">🥛 Sem lactose</span></div>
-      <div class="float-card"><div class="ic">🎂</div><div><b>Fofo, úmido e com gosto de doce</b><small>sem adoçante amargando na boca</small></div></div>
-    </div>
-  </div>
-</header>
-
-<!-- DOR + CALCULADORA (escura) -->
-<section class="dark">
-  <div class="c">
-    <span class="kicker">Seja sincera</span>
-    <h2 class="title">Quantas dessas <span class="hl">você já viveu?</span></h2>
-    <div class="pain-grid">
-      <div class="pain rv"><span class="e">🚫</span><span>Ouviu <b>“corta o açúcar”</b> e, junto com ele, cortou <b>toda a graça de comer</b>.</span></div>
-      <div class="pain rv"><span class="e">💸</span><span>Pagou <b>R$ 25 numa caixinha de doce diet</b> minúscula, com <b>gosto de remédio</b>.</span></div>
-      <div class="pain rv"><span class="e">🎂</span><span>No aniversário, todo mundo comeu bolo. <b>Você comeu uma gelatina diet</b>, fingindo que não ligava.</span></div>
-      <div class="pain rv"><span class="e">🗑️</span><span>Tentou bolo sem açúcar da internet: saiu <b>seco, amargo e solado</b>. Direto pro lixo.</span></div>
-      <div class="pain rv"><span class="e">🌙</span><span>Bate aquela <b>vontade de doce à noite</b>, você resiste o dia todo… e depois <b>come escondido e se culpa</b>.</span></div>
-      <div class="pain rv"><span class="e">😔</span><span>Já pensou: <b>“doce gostoso não é mais pra mim”</b>.</span></div>
-    </div>
-    <p class="punch rv">Não é falta de força de vontade. <span>Ninguém te ensinou a fazer doce sem açúcar que presta.</span></p>
-
-    <div class="calc rv" id="calc">
-      <h3>💸 Quanto isso já te custa?</h3>
-      <p class="sub">Doce diet caro + receita que deu errado. Arraste e veja.</p>
-      <div class="rng"><label>Doces diet ou receitas perdidas por mês <b id="v-f">4</b></label><input type="range" id="r-f" min="1" max="15" value="4" aria-label="Doces diet ou receitas perdidas por mês"></div>
-      <div class="rng"><label>Gasto médio de cada vez <b id="v-c">R$ 20</b></label><input type="range" id="r-c" min="10" max="50" step="5" value="20" aria-label="Gasto médio de cada vez"></div>
-      <div class="loss">
-        <div><small>Por mês</small><b id="o-m">R$ 80</b></div>
-        <div><small>Em 6 meses</small><b id="o-s">R$ 480</b></div>
-        <div class="yr"><small>Em 1 ano jogado fora</small><b id="o-y">R$ 960</b></div>
-      </div>
-      <p class="vs-price">A Despensa Livre começa em <b>R$ 17,90, uma vez só</b>.</p>
-      <p class="foot">Simulação com os valores que você escolheu. Não é promessa de economia.</p>
-    </div>
+<main>
+<!-- 1. ABERTURA -->
+<section class="hero">
+  <div class="w">
+    <h1>Bolo fofinho, cobertura escorrendo e <em>nem uma colher de açúcar.</em></h1>
+    <div class="foto"><picture><source media="(max-width:640px)" srcset="img/v2/hero-m.webp"><img src="img/v2/hero.webp" width="832" height="1040" alt="Fatia de bolo de cenoura com calda de chocolate escorrendo" fetchpriority="high"></picture></div>
+    <p class="sub">60 receitas sem açúcar adicionado, sem glúten e sem lactose. Quase todas saem de 3 misturas que você deixa prontas na despensa.</p>
+    <div><a class="btn cta" href="#planos">Quero as 60 receitas<small>A partir de R$&nbsp;17,90, pagamento único</small></a>
+    <p class="linha">Guia digital, você lê no celular. Garantia de 30 dias.</p></div>
   </div>
 </section>
 
-<!-- O CULPADO + MÉTODO -->
+<div class="fatos"><div class="w"><ul>
+  <li><b>24</b><span>bolos</span></li><li><b>22</b><span>doces</span></li><li><b>14</b><span>pães</span></li>
+</ul></div></div>
+
+<!-- 2. VITRINE -->
 <section>
-  <div class="c">
-    <span class="kicker">O verdadeiro culpado</span>
-    <h2 class="title">Por que quase todo doce sem açúcar <span class="hl">fica ruim</span></h2>
-    <div class="why">
-      <div class="card rv"><div class="x">1</div><div><h3>Tiram o açúcar e não repõem o que ele fazia</h3><p>Açúcar não é só doçura: ele segura a umidade, dá maciez e cor. Tira sem compensar e o bolo sai <b>seco e borrachudo</b>.</p></div></div>
-      <div class="card rv"><div class="x">2</div><div><h3>Adoçante errado, na dose errada</h3><p>É daí que vem aquele <b>gosto amargo de remédio</b> que fica na boca e denuncia o doce “diet” na primeira garfada.</p></div></div>
-      <div class="card rv"><div class="x">3</div><div><h3>Cada receita usa uma base diferente</h3><p>Uma pede farinha de arroz, outra de amêndoa, outra aveia. Você acerta uma vez e <b>nunca mais consegue repetir</b>.</p></div></div>
+  <div class="w">
+    <h2>Qual você faria primeiro?</h2>
+    <p class="sub">Todas estas estão no guia, com ingredientes, tempo e passo a passo numerado. Nenhuma leva açúcar na lista.</p>
+    <div class="vitrine">
+      <figure class="g"><img src="img/v2/prestigio.webp" width="640" height="800" loading="lazy" alt="Fatia de bolo prestígio com recheio de coco"><figcaption>Bolo Prestígio<span>Massa de chocolate, recheio de coco cremoso</span></figcaption></figure>
+      <figure><img src="img/v2/laranja.webp" width="640" height="640" loading="lazy" alt="Bolo de laranja com calda"><figcaption>Bolo de Laranja<span>Com calda da própria fruta</span></figcaption></figure>
+      <figure><img src="img/v2/coco.webp" width="640" height="640" loading="lazy" alt="Bolo de coco molhadinho"><figcaption>Coco Molhadinho<span>Regado com leite de coco</span></figcaption></figure>
+      <figure><img src="img/v2/brigadeiro.webp" width="720" height="543" loading="lazy" alt="Brigadeiros de chocolate"><figcaption>Brigadeiro<span>25 min, de enrolar</span></figcaption></figure>
+      <figure><img src="img/v2/maracuja.webp" width="640" height="640" loading="lazy" alt="Mousse de maracujá na taça"><figcaption>Mousse de Maracujá<span>15 min e geladeira</span></figcaption></figure>
+      <figure class="g"><img src="img/v2/chocolate.webp" width="640" height="800" loading="lazy" alt="Bolo de chocolate fofinho com cobertura"><figcaption>Bolo de Chocolate Fofinho<span>45 minutos, com cacau 100%</span></figcaption></figure>
+      <figure><img src="img/v2/banana.webp" width="640" height="640" loading="lazy" alt="Bolo de banana com canela"><figcaption>Banana com Canela<span>Adoçado quase só pela fruta</span></figcaption></figure>
+      <figure><img src="img/v2/brownie.webp" width="640" height="640" loading="lazy" alt="Brownies de chocolate empilhados"><figcaption>Brownie<span>40 minutos</span></figcaption></figure>
+      <figure><img src="img/v2/pudim.webp" width="720" height="543" loading="lazy" alt="Pudim com calda de ameixa"><figcaption>Pudim<span>Com calda de ameixa</span></figcaption></figure>
+      <figure><img src="img/v2/pao.webp" width="720" height="543" loading="lazy" alt="Pão de forma fatiado"><figcaption>Pão de Forma<span>Pro café e pro lanche</span></figcaption></figure>
     </div>
-    <h2 class="title" style="margin-top:52px">A solução: <span class="hl">3 Misturas-Mestras</span></h2>
-    <p class="lead-c">Você prepara os potes uma vez por mês. Toda receita parte de uma base já calibrada pra ficar macia, úmida e doce sem açúcar.</p>
-    <div class="media-card rv"><img src="img/potes-novo.jpg" alt="Três potes com as Misturas-Mestras" width="960" height="720" loading="lazy"><span class="cap">🫙 Prepare uma vez, use o mês inteiro</span></div>
-    <div class="mix rv">
-      <div><b>1</b>Bolos<span>fofos e úmidos</span></div>
-      <div><b>2</b>Doces<span>cremosos, zero açúcar</span></div>
-      <div><b>3</b>Pães<span>de bônus: miolo aerado</span></div>
-    </div>
+    <p class="legenda">Fotos ilustrativas das receitas.</p>
+    <a class="btn cta" href="#planos">Quero fazer essas receitas</a>
   </div>
 </section>
 
-<!-- COMPARAÇÃO -->
-<section style="background:#fff">
-  <div class="c">
-    <span class="kicker">A diferença</span>
-    <h2 class="title">Doce diet e receita da internet <span class="hl">vs. Despensa Livre</span></h2>
-    <div class="card vs rv">
-      <div class="vs-row vs-head"><div>Diet / internet</div><div>Despensa Livre</div></div>
-      <div class="vs-row"><div>Seco e borrachudo</div><div>Fofo e úmido</div></div>
-      <div class="vs-row"><div>Gosto de adoçante</div><div>Gosto de doce de verdade</div></div>
-      <div class="vs-row"><div>R$ 25 numa caixinha</div><div>Mistura caseira, fração do preço</div></div>
-      <div class="vs-row"><div>Tira só o açúcar</div><div>Sem açúcar, glúten e lactose</div></div>
-      <div class="vs-row"><div>Doce separado, escondido</div><div>A família toda come o mesmo</div></div>
-      <div class="vs-row"><div>Sem garantia</div><div>Deu certo ou dinheiro de volta</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- GALERIA -->
-<section>
-  <div class="cw">
-    <span class="kicker">De volta pra sua mesa</span>
-    <h2 class="title">Tudo o que te mandaram <span class="hl">cortar</span></h2>
-    <div class="gal">
-      <div class="card rv"><img src="img/bolo.jpg" alt="Bolos sem açúcar" width="960" height="720" loading="lazy"><div><h3>Bolos</h3><small>Chocolate, cenoura, laranja, formigueiro</small></div></div>
-      <div class="card rv"><img src="img/brigadeiro.jpg" alt="Brigadeiros sem açúcar" width="960" height="720" loading="lazy"><div><h3>Doces</h3><small>Brigadeiro, mousse, pudim</small></div></div>
-      <div class="card rv"><img src="img/pao.jpg" alt="Pães sem glúten" width="960" height="720" loading="lazy"><div><h3>Pães</h3><small>Pro café da manhã e da tarde</small></div></div>
-      <div class="card rv"><img src="img/natal.jpg" alt="Receitas de festa sem açúcar" width="960" height="720" loading="lazy"><div><h3>Festas</h3><small>Panetone, pavê, bolo de aniversário</small></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- DEPOIMENTOS -->
-<section style="background:#fff">
-  <div class="cw">
-    
-<span class="kicker">Histórias reais</span>
-<h2 class="title">Elas <span class="hl">voltaram a comer doce</span></h2>
-
-<div class="c" style="padding:0">
-  <div class="ai-note" style="text-align:center; justify-content:center; width:100%;">
-    💬 <span>Quem comprou, aprovou! Veja a experiência de nossas clientes.</span>
-  </div>
-</div>
-
-<div class="carousel" id="car">
-  <div class="card rev">
-    <span class="ai"></span>
-    <div class="who">
-      <div class="av" style="background:#FF5A1F">RS</div>
-      <div>
-        <div class="nm">Rosana S.</div>
-        <div class="meta">Marido não pode açúcar</div>
-      </div>
-    </div>
-    <div class="stars">★★★★★</div>
-    <p>“Fiz o bolo de chocolate e ninguém percebeu que não tinha açúcar. Meu marido comeu o mesmo que a gente, pela primeira vez em anos.”</p>
-  </div>
-
-  <div class="card rev">
-    <span class="ai"></span>
-    <div class="who">
-      <div class="av" style="background:#F0246E">MF</div>
-      <div>
-        <div class="nm">Maria F.</div>
-        <div class="meta">62 anos</div>
-      </div>
-    </div>
-    <div class="stars">★★★★★</div>
-    <p>“Parei de comprar aquele doce diet caro com gosto de remédio. O brigadeiro daqui é cremoso de verdade.”</p>
-  </div>
-
-  <div class="card rev">
-    <span class="ai"></span>
-    <div class="who">
-      <div class="av" style="background:#18C964">CL</div>
-      <div>
-        <div class="nm">Cláudia L.</div>
-        <div class="meta">Cortou o açúcar este ano</div>
-      </div>
-    </div>
-    <div class="stars">★★★★★</div>
-    <p>“Os potes são geniais. Preparo no domingo e na semana só finalizo. Aquela vontade de doce à noite agora tem resposta.”</p>
-  </div>
-
-  <div class="card rev">
-    <span class="ai"></span>
-    <div class="who">
-      <div class="av" style="background:#6A2BD9">TA</div>
-      <div>
-        <div class="nm">Terezinha A.</div>
-        <div class="meta">71 anos</div>
-      </div>
-    </div>
-    <div class="stars">★★★★★</div>
-    <p>“Não sou boa com celular, mas o passo a passo numerado é fácil. Fiz o bolo de cenoura 4 vezes, deu certo em todas.”</p>
-  </div>
-</div>
-
-    <div class="dots"><button aria-label="Anterior" onclick="slide(-1)">‹</button><button aria-label="Próximo" onclick="slide(1)">›</button></div>
-    <p class="disc">Resultados podem variar conforme ingredientes e forno.</p>
-    <div class="c" style="padding:0">
-      <div class="banner rv"><img src="img/familia.jpg" alt="Família reunida no café da tarde" width="960" height="720" loading="lazy"><div class="ov"><h3>Uma mesa só</h3><p>Sem sobremesa separada, sem olhar de pena. Todo mundo comendo o mesmo bolo, de novo.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- PRA QUEM É -->
-<section>
-  <div class="cw">
-    <span class="kicker">Sem enrolação</span>
-    <h2 class="title">Isso é <span class="hl">pra você?</span></h2>
-    <div class="who-grid">
-      <div class="card who-box yes rv"><h3>✅ É pra você se…</h3><ul>
-        <li>Precisa ou quer cortar o açúcar, mas não larga o doce</li>
-        <li>Não aguenta mais doce diet caro e com gosto de remédio</li>
-        <li>Cozinha pra alguém em casa que não pode comer açúcar</li>
-        <li>Quer receita com ingrediente de mercado comum</li>
-      </ul></div>
-      <div class="card who-box no rv"><h3>🚫 Não é pra você se…</h3><ul>
-        <li>Procura tratamento para diabetes (isso é com seu médico)</li>
-        <li>Não quer passar nem 15 minutos na cozinha</li>
-        <li>Prefere continuar pagando R$ 25 numa caixinha de doce diet</li>
-      </ul></div>
-    </div>
-  </div>
-</section>
-
-<!-- TIMELINE -->
-<section style="background:#fff">
-  <div class="c">
-    <span class="kicker">Seu caminho</span>
-    <h2 class="title">Seu primeiro bolo sem açúcar <span class="hl">em 3 passos</span></h2>
-    <div class="tl">
-      <div class="card rv"><small>Passo 1 · 15 minutos</small><h3>Monte seus potes</h3><p>Uma vez por mês, você mistura as 3 bases e guarda na despensa.</p></div>
-      <div class="card rv"><small>Passo 2 · 1 minuto</small><h3>Escolha a receita</h3><p>Bolo pro café, brigadeiro pra vontade da noite ou sobremesa de domingo. Abra no celular e siga as fotos.</p></div>
-      <div class="card rv"><small>Passo 3 · Mão na massa</small><h3>Finalize e sirva</h3><p>Pegue a medida do pote, junte os ingredientes frescos e leve ao forno. Pronto.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- STACK -->
-<section>
-  <div class="c">
-    <span class="kicker">Tudo incluído</span>
-    <h2 class="title">Olha tudo o que <span class="hl">você leva hoje</span></h2>
-    <div class="media-card rv" style="margin-bottom:16px"><img src="img/mockup.jpg" alt="Guia Despensa Livre no tablet e celular" width="960" height="720" loading="lazy"><span class="cap">📱 Celular, tablet ou impresso</span></div>
-    <div class="card rv">
-      <ul class="inc">
-        <li><span class="ic">🫙</span><div class="t"><b>Guia das 3 Misturas-Mestras</b><small>Medidas exatas e como armazenar</small></div><span class="v">R$ 47</span></li>
-        <li><span class="ic">📗</span><div class="t"><b>60 receitas com passo a passo numerado</b><small>Bolos, doces e pães sem açúcar, de primeira</small></div><span class="v">R$ 37</span></li>
-        <li><span class="ic">🌙</span><div class="t"><b><span class="free">BÔNUS 1</span>Doce da Noite em 5 Minutos</b><small>Pra matar a vontade de doce sem culpa e sem forno</small></div><span class="v">R$ 27</span></li>
-        <li><span class="ic">🎉</span><div class="t"><b><span class="free">BÔNUS 2</span>Kit Festa Sem Açúcar</b><small>Bolo de aniversário, docinhos e salgadinhos</small></div><span class="v">R$ 27</span></li>
-        <li><span class="ic">🔍</span><div class="t"><b><span class="free">BÔNUS 3</span>Guia dos Rótulos Traiçoeiros</b><small>Os nomes que o açúcar usa pra se esconder</small></div><span class="v">R$ 19</span></li>
-        <li><span class="ic">🛒</span><div class="t"><b><span class="free">BÔNUS 4</span>Lista de Compras Econômica</b><small>O que comprar e onde economizar</small></div><span class="v">R$ 14</span></li>
-        <li><span class="ic">🔄</span><div class="t"><b><span class="free new">NOVO</span>Mapa das Substituições</b><small>Troque açúcar, leite e farinha em qualquer receita</small></div><span class="v">R$ 19</span></li>
-      </ul>
-      <div class="total"><span>Valor total</span><s>R$ 190</s></div>
-    </div>
-    <p class="note">🎁 Os 5 bônus vêm só no <b>Plano Completo</b>.</p>
-
-    <div class="card xmas rv" style="margin-top:22px">
-      <img src="img/natal.jpg" alt="Mesa de Natal com panetone" width="960" height="720" loading="lazy">
-      <div class="in">
-        <span class="pill">🎄 INCLUSO NO PLANO COMPLETO · ATÉ 24/12</span>
-        <h3 style="font-size:20px">Natal Sem Açúcar: a ceia igual pra todo mundo.</h3>
-        <p style="font-size:14.5px;color:var(--ink-2);margin-top:6px">Panetone, rabanada, pavê e sobremesas sem açúcar. Já vem de presente no Plano Completo:</p>
-        <div class="price-sm"><s>R$ 29,90</s> R$ 0 no Completo</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- OFERTA (escura) -->
-<section id="oferta" class="dark">
-  <div class="c">
-    <span class="kicker">Faça a conta</span>
-    <h2 class="title">Começa por menos que <span class="hl">uma caixinha de doce diet</span></h2>
-    <ul class="sum rv">
-      <li><span>1 caixinha de doce diet</span><s>R$ 25</s></li>
-      <li><span>1 bolo sem açúcar de encomenda</span><s>R$ 60+</s></li>
-      <li><span>Receitas que deram errado no mês</span><s>R$ 60+</s></li>
-      <li class="us"><span>Despensa Livre (a partir de)</span><span>R$ 17,90</span></li>
+<!-- 3. PROBLEMA -->
+<section class="escuro">
+  <div class="w">
+    <h2>Seu bolo sem açúcar virou borracha? Olha o que aconteceu.</h2>
+    <p class="sub">Você trocou o açúcar pelo adoçante, seguiu a receita direitinho e tirou do forno um bolo seco, baixo, com aquele gosto que fica na boca. Ovo, óleo e cacau direto pro lixo. Quase sempre é um destes três motivos.</p>
+    <ul class="causas">
+      <li><h3>Tiraram o açúcar e não puseram nada no lugar</h3><p>Açúcar também segura a umidade e deixa a massa macia. Quem só corta, perde os dois. O bolo resseca antes de esfriar.</p></li>
+      <li><h3>Adoçante errado, na dose errada</h3><p>O da gotinha do café não foi feito pro forno. E colher a mais é o que dá aquele amargo de remédio.</p></li>
+      <li><h3>Cada receita pede uma farinha diferente</h3><p>Uma usa arroz, outra amêndoa, outra aveia. Você compra cinco pacotes, usa um pouco de cada e nunca acerta duas vezes.</p></li>
     </ul>
-    <div class="stair rv" id="stair">
-      <p class="st-intro">Tudo o que vem no Plano Completo vale <b>R$ 220</b>. Mas eu quero que isso chegue na sua cozinha, então…</p>
-      <div class="st"><span>Não vou te cobrar</span><s>R$ 220</s></div>
-      <div class="st"><span>Nem</span><s>R$ 97</s></div>
-      <div class="st"><span>Nem mesmo</span><s>R$ 47</s></div>
-      <div class="st"><span>Nem os R$ 25 de uma caixinha diet</span><s>R$ 25</s></div>
-      <div class="st final"><span>Hoje, a partir de</span><b>R$ 17,90</b></div>
+    <p class="virada">O que falta é uma base certa. <em>Com a base pronta, trocar o sabor fica fácil.</em></p>
+  </div>
+</section>
+
+<!-- 4. MECANISMO -->
+<section id="misturas">
+  <div class="w">
+    <h2>3 potes na despensa. 53&nbsp;receitas saindo deles.</h2>
+    <p class="sub">São as Misturas-Mestras: três combinações de ingredientes secos já na proporção certa. Você mistura uma vez, etiqueta, guarda e só tira a medida que a receita pede.</p>
+    <div class="potes">
+      <article class="pote">
+        <svg viewBox="0 0 120 160" role="img" aria-label="Pote com camadas da Mistura Bolos"><clipPath id="j"><path d="M18 38h84q8 8 8 18v84q0 14-14 14H24q-14 0-14-14V56q0-10 8-18z"/></clipPath><g clip-path="url(#j)"><rect width="120" height="160" fill="#F4E9D6"/><rect y="62" width="120" height="14" fill="#D9A25A"/><path d="M0 76q30-7 60 0t60 0v30H0z" fill="#FFF9EC"/><path d="M0 100q30 7 60 0t60 0v26H0z" fill="#F3DCA6"/><path d="M0 122q30-6 60 0t60 0v40H0z" fill="#E4BE78"/></g><path d="M18 38h84q8 8 8 18v84q0 14-14 14H24q-14 0-14-14V56q0-10 8-18z" fill="none" stroke="#2A130C" stroke-width="4"/><rect x="14" y="12" width="92" height="24" rx="6" fill="#C4661A" stroke="#2A130C" stroke-width="4"/><rect x="28" y="86" width="64" height="30" rx="4" fill="#FFFDF8" stroke="#2A130C" stroke-width="2.5"/><text x="60" y="106" text-anchor="middle" font-family="Caprasimo,serif" font-size="17" fill="#2A130C">Bolos</text></svg>
+        <div><h3>Mistura Bolos</h3><p class="qt"><b>27</b>receitas partem dela</p></div>
+        <div class="d"><p><b>Pra que serve:</b> bolos, cupcakes, cookies, brownie e biscoitos.</p><p><b>O que vai no pote:</b> farinha de arroz, fécula de batata, amido de milho e goma xantana, que dá a liga no lugar do glúten.</p></div>
+      </article>
+      <article class="pote">
+        <svg viewBox="0 0 120 160" role="img" aria-label="Pote com camadas da Mistura Doces"><g clip-path="url(#j)"><rect width="120" height="160" fill="#F4E9D6"/><path d="M0 64q30-7 60 0t60 0v30H0z" fill="#EBCB95"/><path d="M0 82q30 7 60 0t60 0v40H0z" fill="#FFFFFF"/><path d="M0 118q30-6 60 0t60 0v46H0z" fill="#FBEBCB"/></g><path d="M18 38h84q8 8 8 18v84q0 14-14 14H24q-14 0-14-14V56q0-10 8-18z" fill="none" stroke="#2A130C" stroke-width="4"/><rect x="14" y="12" width="92" height="24" rx="6" fill="#8C3D12" stroke="#2A130C" stroke-width="4"/><rect x="28" y="86" width="64" height="30" rx="4" fill="#FFFDF8" stroke="#2A130C" stroke-width="2.5"/><text x="60" y="106" text-anchor="middle" font-family="Caprasimo,serif" font-size="17" fill="#2A130C">Doces</text></svg>
+        <div><h3>Mistura Doces</h3><p class="qt"><b>13</b>receitas partem dela</p></div>
+        <div class="d"><p><b>Pra que serve:</b> brigadeiro, beijinho, pudim, mousse, pavê e recheio.</p><p><b>O que vai no pote:</b> leite de coco em pó, adoçante culinário e amido. Com água quente, vira o nosso leite condensado em 8 minutos.</p></div>
+      </article>
+      <article class="pote">
+        <svg viewBox="0 0 120 160" role="img" aria-label="Pote com camadas da Mistura Pães"><g clip-path="url(#j)"><rect width="120" height="160" fill="#F4E9D6"/><path d="M0 60q30-5 60 0t60 0v20H0z" fill="#A8733A"/><path d="M0 72q30 6 60 0t60 0v20H0z" fill="#CFA36A"/><path d="M0 84q30-6 60 0t60 0v30H0z" fill="#FFFFFF"/><path d="M0 106q30 6 60 0t60 0v26H0z" fill="#FFF1D2"/><path d="M0 126q30-6 60 0t60 0v36H0z" fill="#E4BE78"/></g><path d="M18 38h84q8 8 8 18v84q0 14-14 14H24q-14 0-14-14V56q0-10 8-18z" fill="none" stroke="#2A130C" stroke-width="4"/><rect x="14" y="12" width="92" height="24" rx="6" fill="#F2B544" stroke="#2A130C" stroke-width="4"/><rect x="28" y="86" width="64" height="30" rx="4" fill="#FFFDF8" stroke="#2A130C" stroke-width="2.5"/><text x="60" y="106" text-anchor="middle" font-family="Caprasimo,serif" font-size="17" fill="#2A130C">Pães</text></svg>
+        <div><h3>Mistura Pães</h3><p class="qt"><b>13</b>receitas partem dela</p></div>
+        <div class="d"><p><b>Pra que serve:</b> pão de forma, pãozinho, pizza, focaccia, wrap e rosca.</p><p><b>O que vai no pote:</b> farinha de arroz, fécula, polvilho doce, linhaça e psyllium, que segura o ar da fermentação.</p></div>
+      </article>
     </div>
-    <h2 class="title" style="margin-top:44px">Escolha <span class="hl">seu plano</span></h2>
-    <div class="plans">
-      <!-- PLANO COMPLETO (recomendado) -->
-      <div class="plan pro rv">
-        <span class="tag">⭐ RECOMENDADO</span>
-        <div class="pname">Plano Completo</div>
-        <div class="pdesc">Tudo pra comer doce todo dia, sem açúcar</div>
-        <div class="old">De <s>R$ 220</s> <span class="off">-86%</span></div>
-        <div class="price"><span class="cur">R$</span><span class="big">29</span><span class="cents">,90</span></div>
-        <div class="perday">Pagamento único · acesso vitalício</div>
-        <ul class="feat">
-          <li>Guia das 3 Misturas-Mestras</li>
-          <li>60 receitas com passo a passo numerado</li>
-          <li><b>Bônus 1:</b> Doce da Noite em 5 Minutos</li>
-          <li><b>Bônus 2:</b> Kit Festa Sem Açúcar</li>
-          <li><b>Bônus 3:</b> Guia dos Rótulos Traiçoeiros</li>
-          <li><b>Bônus 4:</b> Lista de Compras Econômica</li>
-          <li><b>Bônus 5:</b> Mapa das Substituições</li>
-          <li class="hot">🎄 <b>Natal Sem Açúcar incluso</b> (panetone, rabanada, pavê)</li>
-        </ul>
-        <div class="ends">⏳ Natal incluso só até <b id="t-card">--</b></div>
-        <a class="btn pulse" href="https://pay.cakto.com.br/jfy8a4w_1452300"><span>Quero o Plano Completo<small>Só R$ 12 a mais e leva tudo</small></span><span class="arr">→</span></a>
-      </div>
-      <!-- PLANO BÁSICO -->
-      <div class="plan basic rv">
-        <div class="pname">Plano Básico</div>
-        <div class="pdesc">Só o essencial pra começar</div>
-        <div class="price sm"><span class="cur">R$</span><span class="big">17</span><span class="cents">,90</span></div>
-        <div class="perday">Pagamento único</div>
-        <ul class="feat">
-          <li>Guia das 3 Misturas-Mestras</li>
-          <li>60 receitas com passo a passo numerado</li>
-          <li class="off-i">5 bônus</li>
-          <li class="off-i">Natal Sem Açúcar</li>
-        </ul>
-        <a class="btn ghost" href="https://pay.cakto.com.br/nzq639e_1452258"><span>Quero o Plano Básico</span></a>
-      </div>
+    <p class="conta"><b>Na prática:</b> um pote da Mistura Bolos rende cerca de 7 xícaras, e a maioria dos bolos pede 2. Dá uns 3 bolos de sabores diferentes sem medir farinha de novo. As medidas exatas das três misturas estão no guia. As outras 7 receitas nem precisam de pote.</p>
+    <ol class="passos">
+      <li><h3>Monte os potes</h3><p>Uns 15 minutos para os três. Bem fechados e em lugar seco, duram até 3 meses.</p></li>
+      <li><h3>Escolha o sabor</h3><p>Cenoura, chocolate, coco, limão, café. Cada receita já diz qual mistura usar e quanto.</p></li>
+      <li><h3>Junte o fresco e asse</h3><p>Ovo, óleo, fruta, fermento e forno. Pra vontade de última hora, tem bolo de caneca em 5 minutos.</p></li>
+    </ol>
+    <a class="btn cta" href="#planos">Quero as 3 misturas e as receitas</a>
+  </div>
+</section>
+
+<!-- 5. CARDÁPIO -->
+<section class="cardapio">
+  <div class="w">
+    <h2>O cardápio inteiro, receita por receita</h2>
+    <p class="sub">Você não vai comprar no escuro. Estas são as 60 receitas do guia, com o tempo de cada uma.</p>
+    <details open><summary>24 bolos<span><span class="abre">ver lista</span><span class="fecha">fechar</span></span></summary><ul>
+      <li>Bolo de Cenoura<i></i><span>50 min</span></li>
+      <li>Bolo de Chocolate Fofinho<i></i><span>45 min</span></li>
+      <li>Bolo de Laranja<i></i><span>45 min</span></li>
+      <li>Bolo de Banana com Canela<i></i><span>50 min</span></li>
+      <li>Bolo de Fubá<i></i><span>50 min</span></li>
+      <li>Bolo de Coco Molhadinho<i></i><span>50 min</span></li>
+      <li>Bolo de Limão com Glacê<i></i><span>45 min</span></li>
+      <li>Bolo de Maçã com Canela<i></i><span>55 min</span></li>
+      <li>Bolo Formigueiro<i></i><span>45 min</span></li>
+      <li>Bolo de Milho Verde<i></i><span>55 min</span></li>
+      <li>Bolo de Mandioca<i></i><span>1h10</span></li>
+      <li>Bolo de Abacaxi Invertido<i></i><span>55 min</span></li>
+      <li>Bolo de Café<i></i><span>45 min</span></li>
+      <li>Bolo Mármore<i></i><span>50 min</span></li>
+      <li>Bolo de Chocolate com Beterraba<i></i><span>50 min</span></li>
+      <li>Bolo de Maracujá<i></i><span>45 min</span></li>
+      <li>Bolo de Abóbora com Coco<i></i><span>55 min</span></li>
+      <li>Bolo de Amendoim<i></i><span>45 min</span></li>
+      <li>Bolo de Churros<i></i><span>50 min</span></li>
+      <li>Bolo Prestígio<i></i><span>1h</span></li>
+      <li>Bolo de Caneca de Chocolate<i></i><span>5 min</span></li>
+      <li>Cupcakes de Baunilha<i></i><span>40 min</span></li>
+      <li>Bolo de Iogurte<i></i><span>45 min</span></li>
+      <li>Bolo de Morango com Chantilly de Coco<i></i><span>1h + geladeira</span></li>
+    </ul></details>
+    <details><summary>22 doces<span><span class="abre">ver lista</span><span class="fecha">fechar</span></span></summary><ul>
+      <li>Leite Condensado Livre<i></i><span>8 min</span></li>
+      <li>Brigadeiro de Chocolate<i></i><span>25 min</span></li>
+      <li>Beijinho de Coco<i></i><span>25 min</span></li>
+      <li>Brigadeiro de Amendoim<i></i><span>25 min</span></li>
+      <li>Cajuzinho<i></i><span>30 min</span></li>
+      <li>Doce de Leite Livre<i></i><span>25 min</span></li>
+      <li>Pudim com Calda de Ameixa<i></i><span>1h20 + 4h de geladeira</span></li>
+      <li>Mousse de Maracujá<i></i><span>15 min + 3h de geladeira</span></li>
+      <li>Mousse de Chocolate<i></i><span>10 min + 2h de geladeira</span></li>
+      <li>Pavê de Chocolate<i></i><span>50 min + 4h de geladeira</span></li>
+      <li>Palha Italiana<i></i><span>40 min</span></li>
+      <li>Quindim<i></i><span>50 min</span></li>
+      <li>Cocada Cremosa de Colher<i></i><span>20 min</span></li>
+      <li>Arroz Doce Cremoso<i></i><span>40 min</span></li>
+      <li>Canjica Cremosa<i></i><span>1h + molho</span></li>
+      <li>Manjar de Coco com Calda de Ameixa<i></i><span>25 min + 6h de geladeira</span></li>
+      <li>Bombom de Morango no Pote<i></i><span>30 min + 2h de geladeira</span></li>
+      <li>Sorvete de Banana com Cacau<i></i><span>10 min + congelar</span></li>
+      <li>Gelatina Cremosa de Morango<i></i><span>15 min + 4h de geladeira</span></li>
+      <li>Cookies com Gotas de Cacau<i></i><span>30 min</span></li>
+      <li>Sequilhos de Coco<i></i><span>35 min</span></li>
+      <li>Brownie de Chocolate<i></i><span>40 min</span></li>
+    </ul></details>
+    <details><summary>14 pães<span><span class="abre">ver lista</span><span class="fecha">fechar</span></span></summary><ul>
+      <li>Pão de Forma<i></i><span>2h</span></li>
+      <li>Pãozinho Francês<i></i><span>1h40</span></li>
+      <li>Pão de Hambúrguer<i></i><span>1h40</span></li>
+      <li>Pão de Batata<i></i><span>1h40</span></li>
+      <li>Pão de Cenoura<i></i><span>2h</span></li>
+      <li>Focaccia de Alecrim<i></i><span>1h40</span></li>
+      <li>Massa de Pizza<i></i><span>1h</span></li>
+      <li>Pão Sírio<i></i><span>1h</span></li>
+      <li>Wrap de Frigideira<i></i><span>20 min</span></li>
+      <li>Pão de Frigideira<i></i><span>8 min</span></li>
+      <li>Pão de Queijo<i></i><span>50 min</span></li>
+      <li>Pãozinho de Minuto<i></i><span>30 min</span></li>
+      <li>Pão de Mandioquinha<i></i><span>1h40</span></li>
+      <li>Rosca de Canela<i></i><span>2h</span></li>
+    </ul></details>
+  </div>
+</section>
+
+<!-- 6. POR DENTRO -->
+<section style="padding-bottom:40px">
+  <div class="w">
+    <h2>Abra o guia antes de comprar</h2>
+    <p class="sub">Páginas reais do material, do jeito que chegam pra você. Letra clara, medida em xícara e colher, um passo de cada vez.</p>
+  </div>
+  <div class="paginas" tabindex="0" role="region" aria-label="Páginas do material">
+    <figure><img src="img/v2/pag-01-10.webp" width="600" height="852" loading="lazy" alt="Página da receita de Bolo de Cenoura"><figcaption><b>Bolo de Cenoura</b>Ingredientes, rendimento, tempo e dica em uma página só.</figcaption></figure>
+    <figure><img src="img/v2/pag-01-36.webp" width="600" height="852" loading="lazy" alt="Página da receita de Brigadeiro de Chocolate"><figcaption><b>Brigadeiro de Chocolate</b>Feito com a Mistura Doces e água quente.</figcaption></figure>
+    <figure><img src="img/v2/pag-01-73.webp" width="600" height="852" loading="lazy" alt="Tabela Quando algo dá errado"><figcaption><b>Quando algo dá errado</b>Solou, ressecou, talhou: a causa e a solução.</figcaption></figure>
+    <figure><img src="img/v2/pag-01-11.webp" width="600" height="852" loading="lazy" alt="Página da receita de Bolo de Chocolate Fofinho"><figcaption><b>Bolo de Chocolate Fofinho</b>É a base do Prestígio e do pavê.</figcaption></figure>
+    <figure><img src="img/v2/pag-04-2.webp" width="600" height="852" loading="lazy" alt="Página do Guia dos Rótulos"><figcaption><b>Guia dos Rótulos</b>Do Plano Completo.</figcaption></figure>
+    <figure><img src="img/v2/pag-03-2.webp" width="600" height="852" loading="lazy" alt="Planejamento do Kit Festa"><figcaption><b>Kit Festa</b>Quantidade por convidado e cronograma. Do Plano Completo.</figcaption></figure>
+    <figure><img src="img/v2/pag-07-3.webp" width="600" height="852" loading="lazy" alt="Página da receita de panetone"><figcaption><b>Panetone ou chocotone</b>Do Natal Sem Açúcar, no Plano Completo.</figcaption></figure>
+  </div>
+</section>
+
+<!-- 7. BÔNUS -->
+<section class="bonus">
+  <div class="w">
+    <h2>No Plano Completo vêm mais 6 materiais</h2>
+    <p class="sub">Cada um resolve uma hora em que a vontade de doce costuma ganhar: a noite, a festa, o mercado, o Natal.</p>
+    <ul class="lista-bonus">
+      <li><img src="img/v2/capa-02.webp" width="420" height="596" loading="lazy" alt="Capa do Doce da Noite em 5 Minutos"><div><small>Bônus 1</small><h3>Doce da Noite em 5 Minutos</h3><p>8 receitas sem forno, quase todas prontas em até 5 minutos. Brigadeiro de micro-ondas, cookie de caneca, chocolate quente.</p><p class="util">Pra quando já são dez da noite.</p></div></li>
+      <li><img src="img/v2/capa-03.webp" width="420" height="596" loading="lazy" alt="Capa do Kit Festa Sem Açúcar"><div><small>Bônus 2</small><h3>Kit Festa Sem Açúcar</h3><p>Bolo de aniversário, bombom de uva, coxinha, empadinha e mini pizza, com quantidade por convidado e cronograma.</p><p class="util">Uma mesa só, sem prato separado.</p></div></li>
+      <li><img src="img/v2/capa-04.webp" width="420" height="596" loading="lazy" alt="Capa do Guia dos Rótulos Traiçoeiros"><div><small>Bônus 3</small><h3>Guia dos Rótulos Traiçoeiros</h3><p>15 nomes que o açúcar usa na embalagem, 8 regras de leitura e um checklist de 30 segundos.</p><p class="util">Pra não levar açúcar achando que é “fit”.</p></div></li>
+      <li><img src="img/v2/capa-05.webp" width="420" height="596" loading="lazy" alt="Capa da Lista de Compras Econômica"><div><small>Bônus 4</small><h3>Lista de Compras Econômica</h3><p>Tudo do primeiro mês com a quantidade certa, mais 6 dicas para gastar menos nos ingredientes.</p><p class="util">É só abrir no mercado e marcar.</p></div></li>
+      <li><img src="img/v2/capa-06.webp" width="420" height="596" loading="lazy" alt="Capa do Mapa das Substituições"><div><small>Bônus 5</small><h3>Mapa das Substituições</h3><p>15 trocas com medida: açúcar, trigo, leite, leite condensado, creme de leite, manteiga, ovo.</p><p class="util">Pra adaptar a receita da sua avó.</p></div></li>
+      <li><img src="img/v2/capa-07.webp" width="420" height="596" loading="lazy" alt="Capa do Natal Sem Açúcar"><div><small>Especial de Natal</small><h3>Natal Sem Açúcar</h3><p>Panetone ou chocotone, rabanada assada, bolo de nozes e farofa, com o que dá pra adiantar.</p><p class="util">A mesma ceia pra todo mundo.</p></div></li>
+    </ul>
+    <a class="btn cta" href="#planos">Quero o guia com os bônus</a>
+  </div>
+</section>
+
+<!-- 8. PACOTE -->
+<section style="padding-bottom:56px">
+  <div class="n">
+    <h2>Tudo isto vai pro seu celular</h2>
+    <div class="capas">
+      <img src="img/v2/capa-05.webp" width="420" height="596" loading="lazy" alt=""><img src="img/v2/capa-04.webp" width="420" height="596" loading="lazy" alt=""><img src="img/v2/capa-02.webp" width="420" height="596" loading="lazy" alt=""><img src="img/v2/capa-01.webp" width="420" height="596" loading="lazy" alt="Os 7 materiais do Plano Completo"><img src="img/v2/capa-03.webp" width="420" height="596" loading="lazy" alt=""><img src="img/v2/capa-07.webp" width="420" height="596" loading="lazy" alt=""><img src="img/v2/capa-06.webp" width="420" height="596" loading="lazy" alt="">
     </div>
-    <div class="pay"><span>💠 Pix</span><span>💳 Cartão</span><span>🔒 Compra segura</span><span>⚡ Acesso imediato</span></div>
-    <div class="card guar rv">
-      <div class="seal"><div><b>30</b>DIAS</div></div>
-      <div><h3>Garantia “Doce de Verdade”</h3><p>Faça as receitas por 30 dias. Se o seu bolo não sair fofo e o seu doce não tiver gosto de doce, <b>devolvemos 100% do valor</b> e <b>os bônus continuam seus</b>. O risco é todo nosso.</p></div>
+    <ul class="recebe">
+      <li><span><b>Guia Despensa Livre</b>, com as 3 Misturas-Mestras</span><span>60 receitas</span></li>
+      <li><span>Doce da Noite em 5 Minutos</span><span>+ 8 receitas</span></li>
+      <li><span>Kit Festa Sem Açúcar</span><span>+ 6 receitas</span></li>
+      <li><span>Natal Sem Açúcar</span><span>+ 4 receitas</span></li>
+      <li><span>Rótulos, Compras e Substituições</span><span>3 guias de consulta</span></li>
+      <li><span><b>No Plano Completo</b></span><span>78 receitas em 7 PDFs</span></li>
+    </ul>
+    <p class="sub">Você recebe o acesso por e-mail assim que o pagamento é confirmado. Lê na área de membros ou baixa os PDFs para guardar e imprimir.</p>
+  </div>
+</section>
+
+<!-- 9. PLANOS -->
+<section class="planos" id="planos">
+  <div class="w">
+    <h2>Escolha o seu e faça o primeiro bolo</h2>
+    <p class="sub">São R$&nbsp;12,00 de diferença entre os dois. No Completo, esses R$&nbsp;12,00 trazem mais 6 materiais e mais 18 receitas.</p>
+    <div class="par">
+      <div class="plano top">
+        <p class="faixa">Leva os 7 materiais</p>
+        <h3>Plano Completo</h3>
+        <p class="desc">78 receitas para o dia a dia, a festa e o Natal</p>
+        <div class="preco"><i>R$</i><strong>29</strong><sup>,90</sup></div>
+        <p class="desc">Pagamento único. Menos de 40 centavos por receita.</p>
+        <p class="real">Quem leva o Básico e adiciona o Kit 5 Bônus (R$&nbsp;9,90) e o Natal (R$&nbsp;9,90) no checkout paga <b>R$&nbsp;37,70</b>. Aqui já vem tudo por <b>R$&nbsp;29,90</b>.</p>
+        <ul class="tem">
+          <li><b>Guia com as 3 Misturas-Mestras</b></li>
+          <li><b>60 receitas</b> de bolos, doces e pães</li>
+          <li>Doce da Noite em 5 Minutos</li>
+          <li>Kit Festa Sem Açúcar</li>
+          <li>Guia dos Rótulos Traiçoeiros</li>
+          <li>Lista de Compras Econômica</li>
+          <li>Mapa das Substituições</li>
+          <li>Natal Sem Açúcar</li>
+        </ul>
+        <a class="btn" data-checkout href="https://pay.cakto.com.br/jfy8a4w_1452300">Quero o Plano Completo<small>R$&nbsp;29,90, uma vez só</small></a>
+        <p class="paga">Pix ou cartão. Garantia de 30 dias.</p>
+      </div>
+      <div class="plano basico">
+        <h3>Plano Básico</h3>
+        <p class="desc">O guia principal, completo</p>
+        <div class="preco"><i>R$</i><strong>17</strong><sup>,90</sup></div>
+        <p class="desc">Pagamento único. Cerca de 30 centavos por receita.</p>
+        <ul class="tem">
+          <li><b>Guia com as 3 Misturas-Mestras</b></li>
+          <li><b>60 receitas</b> de bolos, doces e pães</li>
+          <li class="nao">Não inclui os 5 bônus</li>
+          <li class="nao">Não inclui o Natal Sem Açúcar</li>
+        </ul>
+        <a class="btn claro" data-checkout href="https://pay.cakto.com.br/nzq639e_1452258">Quero só o Básico<small>R$&nbsp;17,90, uma vez só</small></a>
+        <p class="paga">Pix ou cartão. Garantia de 30 dias.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- SOBRE -->
-<section style="padding-bottom:20px">
-  <div class="c">
-    <span class="kicker">Quem está por trás</span>
-    <h2 class="title">Sobre a <span class="hl">Dulce Emprendedora</span></h2>
-    <div class="ph">✏️ <b>ESPAÇO PARA A SUA HISTÓRIA REAL</b>: quem criou e testou as receitas, uma foto real na cozinha e por que esse material existe. Não use personagem inventada.</div>
+<!-- 10. GARANTIA -->
+<section>
+  <div class="w gar">
+    <svg class="selo" viewBox="0 0 200 200" role="img" aria-label="Garantia de 30 dias"><circle cx="100" cy="100" r="86" fill="#F2B544" stroke="#F2B544" stroke-width="26" stroke-linecap="round" stroke-dasharray="0 27.02"/><circle cx="100" cy="100" r="78" fill="#2A130C"/><text x="100" y="112" text-anchor="middle" font-family="Caprasimo,serif" font-size="72" fill="#fff">30</text><text x="100" y="140" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="20" fill="#F9E6BD">dias</text></svg>
+    <div>
+      <h2>Faça as receitas por 30 dias. Não gostou, o dinheiro volta.</h2>
+      <p class="sub">Monte os potes, asse o bolo de cenoura, enrole o brigadeiro. Se em 30 dias você achar que não valeu, peça o reembolso e devolvemos 100% do que pagou.</p>
+    </div>
   </div>
 </section>
 
-<!-- FAQ -->
+<!-- 11. DÚVIDAS -->
 <section class="faq">
-  <div class="c">
-    <span class="kicker">Você deve estar pensando…</span>
-    <h2 class="title">Perguntas frequentes</h2>
-    <details><summary>“Todo doce sem açúcar que provei era ruim.”</summary><p>Porque tiraram o açúcar e não repuseram o que ele fazia na massa. As Misturas-Mestras foram montadas justamente pra isso: maciez, umidade e doçura sem açúcar. E se não gostar, a garantia te devolve tudo.</p></details>
-    <details><summary>Usa adoçante? Fica com gosto amargo?</summary><p>As receitas não levam açúcar adicionado. A doçura vem de adoçantes de mercado em dose calibrada e de ingredientes como frutas, sem aquele gosto de remédio. Cada receita diz exatamente o que usar.</p></details>
-    <details><summary>Serve para diabéticos?</summary><p>As receitas são sem açúcar adicionado, sem glúten e sem lactose, mas não são tratamento. Quem tem diabetes ou qualquer condição de saúde deve seguir a orientação do seu médico ou nutricionista.</p></details>
-    <details><summary>“Não sei cozinhar bem.”</summary><p>Foi escrito para quem nunca fez bolo. Cada etapa tem foto, então você vê o ponto certo da massa.</p></details>
-    <details><summary>Qual a diferença entre os planos?</summary><p>O <b>Básico (R$ 17,90)</b> tem o Guia das 3 Misturas-Mestras e as 60 receitas. O <b>Completo (R$ 29,90)</b> tem tudo isso + os 5 bônus + o Natal Sem Açúcar. Por R$ 12 a mais, você leva o pacote inteiro.</p></details>
-    <details><summary>Como recebo o acesso?</summary><p>Logo após o pagamento, no seu e-mail. Com Pix ou cartão é na hora.</p></details>
-    <details><summary>É livro físico?</summary><p>Não, é 100% digital. Você lê no celular, tablet ou computador e pode imprimir.</p></details>
+  <div class="n">
+    <h2>Dúvidas de quem ainda não comprou</h2>
+    <details open><summary>Preciso ter experiência na cozinha?</summary><p>Não. Cada receita tem passo a passo numerado, medidas em xícara e colher, tempo de forno e uma dica. E tem um capítulo só sobre o que fazer quando algo dá errado.</p></details>
+    <details><summary>Os ingredientes são difíceis de achar?</summary><p>A maior parte está no supermercado: farinha de arroz, amido, fécula, ovo, óleo, cacau, frutas. Três costumam estar em loja de produtos naturais ou na internet: goma xantana, psyllium e adoçante culinário em pó. Um pacotinho de xantana dura muitos meses.</p></details>
+    <details><summary>Vai ficar com gosto de adoçante?</summary><p>Depende do adoçante, e o guia explica a diferença entre eles. O eritritol puro, por exemplo, pode deixar um “frescor” na boca. O guia mostra qual usar, quanto usar e o que trocar se você sentir isso.</p></details>
+    <details><summary>As receitas têm zero açúcar?</summary><p>Elas são sem açúcar adicionado. Ingredientes como banana, laranja, cenoura e ameixa seca têm o açúcar natural deles, então o total não é zero.</p></details>
+    <details><summary>Quem tem diabetes pode fazer?</summary><p>O guia é culinário e não substitui orientação de saúde. As receitas têm farinhas, amidos e frutas, que também contam na alimentação. Mostre a lista de ingredientes ao seu médico ou nutricionista antes.</p></details>
+    <details><summary>E quem é celíaco ou tem alergia a leite?</summary><p>As receitas são sem glúten e sem lactose, mas confira sempre o rótulo de cada ingrediente, por causa da contaminação. Algumas, como o pão de queijo, usam queijo sem lactose, que ainda é leite e não serve para quem tem alergia.</p></details>
+    <details><summary>O material é físico ou digital?</summary><p>Digital, em PDF. Nada chega pelo correio. Você lê no celular, no tablet ou no computador, e pode imprimir.</p></details>
+    <details><summary>Como recebo? É na hora?</summary><p>O acesso vai para o e-mail que você colocar na compra, logo depois que o pagamento é confirmado. No Pix costuma levar poucos minutos. Confira também a caixa de spam.</p></details>
+    <details><summary>O que vem em cada plano?</summary><p>O Básico (R$&nbsp;17,90) traz o guia com as 3 Misturas-Mestras e as 60 receitas. O Completo (R$&nbsp;29,90) traz tudo isso, os 5 bônus e o Natal Sem Açúcar: 78 receitas em 7 PDFs.</p></details>
+    <details><summary>Como funciona a garantia?</summary><p>Você tem 30 dias a partir da compra para pedir o reembolso. Devolvemos 100% do valor pago.</p></details>
   </div>
 </section>
 
-<!-- DOIS CAMINHOS (escura) -->
-<section class="dark" style="padding-bottom:44px">
-  <div class="c">
-    <h2 class="title">Hoje você tem <span class="hl">dois caminhos</span></h2>
-    <div class="paths">
-      <div class="path bad rv"><img src="img/pao-errado.jpg" alt="Receita que deu errado" width="960" height="720" loading="lazy"><h3>Seguir igual</h3><p>Doce diet caro com gosto de remédio, receita no lixo e culpa toda vez que bate a vontade.</p></div>
-      <div class="path good-p rv"><img src="img/familia.jpg" alt="Família à mesa" width="960" height="720" loading="lazy"><h3>Começar hoje</h3><p>Bolo fofo e doce cremoso, sem açúcar, e a família inteira comendo o mesmo.</p></div>
-    </div>
-    <a class="btn pulse" href="#oferta"><span>Escolho começar hoje<small>A partir de R$ 17,90 · garantia de 30 dias</small></span><span class="arr">→</span></a>
-    <p class="note" style="color:#C9BFD6">⏳ Natal Sem Açúcar incluso por mais <b style="color:var(--sun)" id="t-end">--</b></p>
+<!-- 12. FECHAMENTO -->
+<section class="fim">
+  <div class="foto"><img src="img/v2/caneca.webp" width="640" height="800" loading="lazy" alt="Bolo de caneca de chocolate com uma colherada"></div>
+  <div class="txt">
+    <h2>Hoje à noite a vontade de doce vai bater.</h2>
+    <p>Você pode abrir mais um pacote cheio de açúcar. Ou pode abrir o guia, pegar uma caneca e comer um bolo de chocolate quentinho em 5 minutos, sabendo tudo o que foi dentro dele.</p>
+    <a class="btn cta" href="#planos">Quero as receitas<small>A partir de R$&nbsp;17,90, com 30 dias de garantia</small></a>
   </div>
 </section>
+</main>
 
-<footer>
-  <p><b>Despensa Livre</b> · Dulce Emprendedora · dulceemprendedora.com</p>
-  <p style="margin-top:6px">Conteúdo culinário e informativo; não substitui orientação médica ou nutricional. Receitas sem açúcar adicionado. Resultados variam conforme ingredientes e equipamento.</p>
-  <p style="margin-top:6px">CNPJ: [preencher] · <a href="#">Termos</a> · <a href="#">Privacidade</a> · <a href="#">Contato</a></p>
-</footer>
+<footer><div class="n">
+  <p><b>Despensa Livre</b>, por Dulce Emprendedora</p>
+  <p>Conteúdo culinário, que não substitui orientação médica ou nutricional. Receitas sem açúcar adicionado; os ingredientes podem conter açúcares naturais. O resultado varia conforme ingredientes e forno. Fotos ilustrativas, algumas criadas com inteligência artificial.</p>
+</div></footer>
 
-<div class="bar" id="bar"><div class="pr"><small>a partir de</small><b>R$ 17,90</b></div><a class="btn" href="#oferta">Quero agora <span class="arr">→</span></a></div>
+<div class="barra" id="barra"><div>a partir de<b>R$&nbsp;17,90</b></div><a class="btn" href="#planos">Ver os planos</a></div>
 
 <script>
-// Contagem REAL até 24/12 23:59 (prazo verdadeiro do bônus de Natal)
+// Leva os parâmetros do anúncio (utm, fbclid...) para o checkout da Cakto
 (function(){
-  var fim=new Date(new Date().getFullYear(),11,24,23,59,59);
-  function tick(){
-    var d=Math.max(0,fim-new Date()),D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4);
-    var t=d<=0?'encerrado':(D>0?D+'d '+H+'h '+M+'m':H+'h '+M+'m');
-    ['t-top','t-card','t-end'].forEach(function(id){var e=document.getElementById(id);if(e)e.textContent=t;});
-  }
-  tick();setInterval(tick,30000);
+  if(location.search.length<2)return;
+  document.querySelectorAll('[data-checkout]').forEach(function(a){
+    var u=new URL(a.href);
+    new URLSearchParams(location.search).forEach(function(v,k){u.searchParams.set(k,v)});
+    a.href=u.toString();
+  });
 })();
-// Calculadora do prejuízo
+// No celular, a lista de bolos começa fechada para a página não ficar longa demais
+if(innerWidth<760)document.querySelector('.cardapio details').open=false;
+// Barra fixa do celular: aparece depois da abertura e some nos planos e no fechamento
 (function(){
-  var f=document.getElementById('r-f'),c=document.getElementById('r-c');
-  var br=function(n){return 'R$ '+n.toLocaleString('pt-BR')};
-  function up(){var m=f.value*c.value;
-    document.getElementById('v-f').textContent=f.value;document.getElementById('v-c').textContent=br(+c.value);
-    document.getElementById('o-m').textContent=br(m);document.getElementById('o-s').textContent=br(m*6);document.getElementById('o-y').textContent=br(m*12);}
-  f.oninput=c.oninput=up;up();
+  var b=document.getElementById('barra'),vis=new Set();
+  if(!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});
+    b.classList.toggle('on',vis.size===0);
+  });
+  document.querySelectorAll('.hero,.planos,.fim,footer').forEach(function(el){io.observe(el)});
 })();
-// Carrossel
-function slide(d){var c=document.getElementById('car');c.scrollBy({left:d*c.firstElementChild.offsetWidth*1.05,behavior:'smooth'});}
-// Barra fixa: aparece após o hero, some quando a oferta está na tela
-(function(){
-  var bar=document.getElementById('bar'),of=document.getElementById('oferta');
-  function chk(){var r=of.getBoundingClientRect();var inOffer=r.top<innerHeight&&r.bottom>0;bar.classList.toggle('show',scrollY>600&&!inOffer);}
-  addEventListener('scroll',chk,{passive:true});chk();
-})();
-// Escadinha de preço: os valores caem um por um quando aparece na tela
-new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');o.disconnect();}})},{threshold:.35}).observe(document.getElementById('stair'));
-// Animação de entrada
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});
-document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 </script>
 </body>
 </html>
