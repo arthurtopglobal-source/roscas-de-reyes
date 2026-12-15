@@ -12,6 +12,14 @@
 <meta property="og:description" content="60 receitas sem açúcar adicionado, sem glúten e sem lactose, feitas com 3 misturas que você guarda na despensa.">
 <meta property="og:image" content="https://dulceemprendedora.com/img/v2/og.jpg">
 <meta property="og:url" content="https://dulceemprendedora.com/">
+<!-- Meta Pixel: Dulce Emprendedora (4693738530904137) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','4693738530904137');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Despensa Livre',content_category:'Receitas',currency:'BRL',value:17.90});
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=4693738530904137&ev=PageView&noscript=1"></noscript>
 <link rel="preload" href="fontes/caprasimo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fontes/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -552,6 +560,13 @@ footer p+p{margin-top:10px}
     a.href=u.toString();
   });
 })();
+// Pixel: InitiateCheckout ao clicar num plano (valor e nome do plano clicado)
+document.querySelectorAll('[data-checkout]').forEach(function(a){
+  a.addEventListener('click',function(){
+    var completo=a.href.indexOf('jfy8a4w')>-1;
+    if(window.fbq)fbq('track','InitiateCheckout',{content_name:completo?'Despensa Livre - Plano Completo':'Despensa Livre - Plano Básico',currency:'BRL',value:completo?29.90:17.90,num_items:1});
+  });
+});
 // No celular, a lista de bolos começa fechada para a página não ficar longa demais
 if(innerWidth<760)document.querySelector('.cardapio details').open=false;
 // Barra fixa do celular: aparece depois da abertura e some nos planos e no fechamento
